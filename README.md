@@ -8,9 +8,9 @@ A local-first moderation workspace and persistent keyword ruleset manager for Le
 
 ## Install
 
-- [Chrome Web Store](#) *(coming soon)*
-- [Edge Add-ons](#) *(coming soon)*
-- [Firefox Add-on](#) *(coming soon)*
+- [Chrome Web Store](https://chromewebstore.google.com/detail/kbfjonhhbdipehfdcfnmolbgiklehnib)
+- [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/aoedcdkdkgejeldnppmlpndonghggapl)
+- [Firefox Add-on](https://addons.mozilla.org/en-US/firefox/addon/localmoderation-for-lemmy/)
 
 ## Features
 
