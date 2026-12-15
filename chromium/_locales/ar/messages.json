@@ -1,0 +1,764 @@
+{
+  "extensionName": {
+    "message": "LocalModeration for Lemmy"
+  },
+  "extensionDescription": {
+    "message": "مساحة إشراف محلية ومجموعات قواعد كلمات دائمة وتكامل Meshranium لمشرفي Lemmy."
+  },
+  "popup_lemmy_session": {
+    "message": "جلسة Lemmy"
+  },
+  "popup_instance": {
+    "message": "الخادم"
+  },
+  "popup_account": {
+    "message": "الحساب"
+  },
+  "popup_managed_communities": {
+    "message": "المجتمعات المُدارة"
+  },
+  "popup_open_panel": {
+    "message": "لوحة المشرف"
+  },
+  "status_not_logged_in": {
+    "message": "غير مسجل الدخول"
+  },
+  "status_verification_pending": {
+    "message": "بانتظار التحقق"
+  },
+  "status_session_open": {
+    "message": "متصل"
+  },
+  "status_unreadable": {
+    "message": "تعذر قراءة الحالة"
+  },
+  "mesh_status_checking": {
+    "message": "جارٍ التحقق"
+  },
+  "mesh_status_mobile": {
+    "message": "الجوال (رابط عميق)"
+  },
+  "mesh_status_off": {
+    "message": "متوقف"
+  },
+  "mesh_status_no_permission": {
+    "message": "لا يوجد إذن"
+  },
+  "mesh_status_connected": {
+    "message": "متصل"
+  },
+  "mesh_status_host_open": {
+    "message": "المضيف مفتوح"
+  },
+  "account_login": {
+    "message": "تسجيل الدخول"
+  },
+  "account_session_closed": {
+    "message": "غير متصل"
+  },
+  "account_session_active": {
+    "message": "جلسة"
+  },
+  "account_settings": {
+    "message": "الإعدادات"
+  },
+  "account_logout": {
+    "message": "تسجيل الخروج"
+  },
+  "nav_workspace_aria": {
+    "message": "مساحة العمل"
+  },
+  "nav_queue": {
+    "message": "قائمة الانتظار"
+  },
+  "nav_rules": {
+    "message": "مجموعات القواعد"
+  },
+  "nav_history": {
+    "message": "السجل"
+  },
+  "nav_settings": {
+    "message": "الإعدادات"
+  },
+  "queue_tabs_aria": {
+    "message": "علامات تبويب الانتظار"
+  },
+  "qtab_all": {
+    "message": "الكل"
+  },
+  "qtab_reports": {
+    "message": "البلاغات"
+  },
+  "qtab_matches": {
+    "message": "تطابقات القواعد"
+  },
+  "qtab_content": {
+    "message": "المحتوى"
+  },
+  "qtab_modlog": {
+    "message": "سجل الإشراف"
+  },
+  "queue_community_aria": {
+    "message": "تصفية المجتمع"
+  },
+  "queue_all_communities": {
+    "message": "جميع مجتمعاتي"
+  },
+  "queue_kind_aria": {
+    "message": "نوع المحتوى"
+  },
+  "queue_kind_both": {
+    "message": "الكل"
+  },
+  "queue_kind_posts": {
+    "message": "المنشورات"
+  },
+  "queue_kind_comments": {
+    "message": "التعليقات"
+  },
+  "queue_sort_aria": {
+    "message": "الترتيب"
+  },
+  "queue_sort_new": {
+    "message": "الأحدث"
+  },
+  "queue_sort_hot": {
+    "message": "الأكثر رواجًا"
+  },
+  "queue_sort_active": {
+    "message": "النشط"
+  },
+  "queue_modlog_action_aria": {
+    "message": "إجراء سجل الإشراف"
+  },
+  "queue_modlog_all": {
+    "message": "جميع الإجراءات"
+  },
+  "queue_modlog_remove_post": {
+    "message": "إزالة منشور"
+  },
+  "queue_modlog_remove_comment": {
+    "message": "إزالة تعليق"
+  },
+  "queue_modlog_lock_post": {
+    "message": "قفل منشور"
+  },
+  "queue_modlog_ban_community": {
+    "message": "حظر من المجتمع"
+  },
+  "queue_page_size_aria": {
+    "message": "حجم الصفحة"
+  },
+  "queue_refresh_title": {
+    "message": "تحديث"
+  },
+  "pagination_prev": {
+    "message": "السابق"
+  },
+  "pagination_next": {
+    "message": "التالي"
+  },
+  "pagination_page": {
+    "message": "صفحة $1"
+  },
+  "pagination_range_page": {
+    "message": "$1–$2  |  صفحة $3"
+  },
+  "pagination_page_of": {
+    "message": "صفحة $1 / $2"
+  },
+  "sidebar_communities": {
+    "message": "المجتمعات"
+  },
+  "sidebar_refresh_communities_title": {
+    "message": "تحديث المجتمعات"
+  },
+  "sidebar_summary": {
+    "message": "الملخص"
+  },
+  "sidebar_open_reports": {
+    "message": "البلاغات المفتوحة"
+  },
+  "sidebar_actions_7d": {
+    "message": "إجراءات آخر 7 أيام"
+  },
+  "sidebar_active_ruleset": {
+    "message": "مجموعة القواعد النشطة"
+  },
+  "sidebar_none": {
+    "message": "لا يوجد"
+  },
+  "sidebar_login_hint": {
+    "message": "سجّل الدخول من الإعدادات."
+  },
+  "queue_empty_autoload_title": {
+    "message": "التحميل التلقائي متوقف"
+  },
+  "queue_empty_autoload_desc": {
+    "message": "اضغط على الزر لجلب البيانات."
+  },
+  "queue_load_btn": {
+    "message": "تحميل القائمة"
+  },
+  "queue_empty_signed_out_desc": {
+    "message": "سجّل الدخول بحساب Lemmy من تبويب الإعدادات."
+  },
+  "queue_empty_clean_title": {
+    "message": "القائمة فارغة"
+  },
+  "queue_empty_clean_all_desc": {
+    "message": "لا توجد بلاغات معلقة أو تطابقات قواعد."
+  },
+  "queue_empty_clean_reports_desc": {
+    "message": "لا توجد بلاغات معلقة."
+  },
+  "queue_empty_no_terms_title": {
+    "message": "لا توجد مصطلحات نشطة"
+  },
+  "queue_empty_no_terms_desc": {
+    "message": "أضف مصطلحات فحص من تبويب مجموعات القواعد."
+  },
+  "queue_empty_no_matches_title": {
+    "message": "لا توجد تطابقات"
+  },
+  "queue_empty_no_matches_desc": {
+    "message": "لم يطابق أي محتوى في هذه الصفحة مجموعة القواعد النشطة."
+  },
+  "queue_empty_no_content_title": {
+    "message": "لم يُعثر على محتوى"
+  },
+  "queue_empty_no_content_desc": {
+    "message": "لا توجد عناصر تطابق المعايير المحددة."
+  },
+  "queue_empty_no_communities_title": {
+    "message": "لا توجد مجتمعات"
+  },
+  "queue_empty_no_communities_desc": {
+    "message": "لم يُعثر على مجتمعات مُدارة."
+  },
+  "queue_empty_no_records_title": {
+    "message": "لا توجد سجلات"
+  },
+  "queue_empty_no_records_desc": {
+    "message": "لا توجد سجلات تطابق هذه الفلاتر في مجتمعاتك المُدارة."
+  },
+  "queue_err_load": {
+    "message": "تعذر تحميل قائمة الانتظار"
+  },
+  "queue_err_reports": {
+    "message": "تعذر تحميل البلاغات"
+  },
+  "queue_err_scan": {
+    "message": "فشل الفحص"
+  },
+  "queue_err_content": {
+    "message": "تعذر تحميل المحتوى"
+  },
+  "queue_err_modlog": {
+    "message": "تعذر تحميل سجل الإشراف"
+  },
+  "action_approve": {
+    "message": "موافقة"
+  },
+  "action_remove": {
+    "message": "إزالة"
+  },
+  "action_lock": {
+    "message": "قفل"
+  },
+  "action_unlock": {
+    "message": "فتح القفل"
+  },
+  "action_copy_link": {
+    "message": "نسخ الرابط"
+  },
+  "action_open": {
+    "message": "فتح"
+  },
+  "label_reporter": {
+    "message": "بلاغ من @$1: $2"
+  },
+  "label_match": {
+    "message": "تطابق: $1"
+  },
+  "label_locked": {
+    "message": "مقفل"
+  },
+  "label_post": {
+    "message": "منشور"
+  },
+  "label_comment": {
+    "message": "تعليق"
+  },
+  "label_user": {
+    "message": "مستخدم"
+  },
+  "label_moderator": {
+    "message": "مشرف"
+  },
+  "toast_link_copied": {
+    "message": "تم نسخ الرابط."
+  },
+  "toast_link_copy_failed": {
+    "message": "تعذر نسخ الرابط."
+  },
+  "toast_report_resolved": {
+    "message": "تمت الموافقة على البلاغ."
+  },
+  "history_report_resolved": {
+    "message": "تمت الموافقة على البلاغ"
+  },
+  "history_report_reopened": {
+    "message": "أُعيد فتح البلاغ"
+  },
+  "toast_missing_content_id": {
+    "message": "لم يُعثر على معرّف المحتوى."
+  },
+  "prompt_reason": {
+    "message": "السبب (اختياري):"
+  },
+  "confirm_lock_toggle": {
+    "message": "هل تريد تبديل حالة القفل؟"
+  },
+  "confirm_remove_content": {
+    "message": "هل تريد إزالة هذا المحتوى؟"
+  },
+  "toast_action_applied": {
+    "message": "تم تطبيق الإجراء."
+  },
+  "history_post_unlocked": {
+    "message": "تم فتح قفل المنشور"
+  },
+  "history_post_locked": {
+    "message": "تم قفل المنشور"
+  },
+  "history_post_removed": {
+    "message": "تمت إزالة المنشور"
+  },
+  "history_comment_removed": {
+    "message": "تمت إزالة التعليق"
+  },
+  "toast_login_first": {
+    "message": "سجّل الدخول أولًا."
+  },
+  "toast_communities_refreshed": {
+    "message": "تم تحديث $1 مجتمعات."
+  },
+  "rules_title": {
+    "message": "مجموعات القواعد"
+  },
+  "rules_import": {
+    "message": "استيراد"
+  },
+  "rules_export": {
+    "message": "تصدير"
+  },
+  "rules_name_label": {
+    "message": "اسم المجموعة"
+  },
+  "rules_name_placeholder": {
+    "message": "مثال: مرشح البريد العشوائي"
+  },
+  "rules_scope_label": {
+    "message": "النطاق"
+  },
+  "rules_scope_global": {
+    "message": "جميع الخوادم"
+  },
+  "rules_scope_instance": {
+    "message": "الخادم النشط"
+  },
+  "rules_status_label": {
+    "message": "الحالة"
+  },
+  "rules_status_enabled": {
+    "message": "مفعّل"
+  },
+  "rules_status_disabled": {
+    "message": "معطّل"
+  },
+  "rules_terms_label": {
+    "message": "المصطلحات"
+  },
+  "rules_terms_hint": {
+    "message": " | مصطلح واحد في كل سطر"
+  },
+  "rules_terms_placeholder": {
+    "message": "spam\nرابط غير مرغوب"
+  },
+  "rules_save": {
+    "message": "حفظ"
+  },
+  "rules_update": {
+    "message": "تحديث"
+  },
+  "rules_clear": {
+    "message": "مسح"
+  },
+  "rules_saved_sets": {
+    "message": "المجموعات المحفوظة"
+  },
+  "rules_set_count": {
+    "message": "$1 مجموعات"
+  },
+  "rules_empty_title": {
+    "message": "لا توجد مجموعات قواعد"
+  },
+  "rules_empty_desc": {
+    "message": "أضف مجموعة قواعد جديدة."
+  },
+  "rules_meta": {
+    "message": "$1 مصطلحًا  |  $2"
+  },
+  "rules_selected": {
+    "message": "محدد"
+  },
+  "rules_use": {
+    "message": "استخدام"
+  },
+  "rules_edit": {
+    "message": "تعديل"
+  },
+  "rules_delete": {
+    "message": "حذف"
+  },
+  "rules_toast_activated": {
+    "message": "تم تحديث مجموعة القواعد النشطة."
+  },
+  "rules_toast_enter_name": {
+    "message": "أدخل اسم المجموعة."
+  },
+  "rules_toast_saved": {
+    "message": "تم حفظ مجموعة القواعد."
+  },
+  "rules_toast_keep_one": {
+    "message": "يجب الإبقاء على مجموعة قواعد واحدة على الأقل."
+  },
+  "rules_confirm_delete": {
+    "message": "هل تريد حذف “$1”؟"
+  },
+  "rules_imported_name": {
+    "message": "مرشحات مستوردة"
+  },
+  "rules_default_set_name": {
+    "message": "المجموعة $1"
+  },
+  "rules_err_invalid_file": {
+    "message": "ملف قواعد غير صالح."
+  },
+  "rules_toast_imported": {
+    "message": "تم استيراد $1 مجموعات."
+  },
+  "history_title": {
+    "message": "سجل الإجراءات"
+  },
+  "history_export": {
+    "message": "تصدير"
+  },
+  "history_period_label": {
+    "message": "الفترة"
+  },
+  "history_period_7": {
+    "message": "آخر 7 أيام"
+  },
+  "history_period_15": {
+    "message": "آخر 15 يومًا"
+  },
+  "history_period_30": {
+    "message": "آخر 30 يومًا"
+  },
+  "history_period_90": {
+    "message": "آخر 90 يومًا"
+  },
+  "history_period_365": {
+    "message": "آخر 365 يومًا"
+  },
+  "history_period_all": {
+    "message": "الكل"
+  },
+  "history_page_size_label": {
+    "message": "حجم الصفحة"
+  },
+  "history_empty_desc": {
+    "message": "لم تُسجّل إجراءات في الفترة المحددة."
+  },
+  "settings_instance_login_title": {
+    "message": "الخادم وتسجيل الدخول"
+  },
+  "settings_instance_label": {
+    "message": "الخادم"
+  },
+  "settings_instance_preset_aria": {
+    "message": "خادم جاهز"
+  },
+  "settings_custom_address": {
+    "message": "عنوان مخصص..."
+  },
+  "settings_custom_instances_group": {
+    "message": "خوادم مخصصة"
+  },
+  "settings_builtin_instances_group": {
+    "message": "خوادم معتمدة مسبقًا"
+  },
+  "settings_custom_instance_hint": {
+    "message": "يمكنك إدخال أي عنوان خادم Lemmy ‏(https:// أو http://). يُطلب الإذن فقط عند الفحص أو تسجيل الدخول."
+  },
+  "settings_save_custom_btn": {
+    "message": "حفظ في القائمة"
+  },
+  "settings_remove_custom_btn": {
+    "message": "إزالة"
+  },
+  "toast_custom_instance_saved": {
+    "message": "تم حفظ الخادم المخصص."
+  },
+  "toast_custom_instance_removed": {
+    "message": "تمت إزالة الخادم المخصص."
+  },
+  "settings_username_label": {
+    "message": "اسم المستخدم / البريد الإلكتروني"
+  },
+  "settings_password_label": {
+    "message": "كلمة المرور"
+  },
+  "settings_totp_label": {
+    "message": "رمز التحقق الثنائي"
+  },
+  "settings_totp_placeholder": {
+    "message": "اختياري"
+  },
+  "settings_captcha_title": {
+    "message": "كابتشا Lemmy"
+  },
+  "settings_captcha_placeholder": {
+    "message": "الإجابة من الصورة"
+  },
+  "settings_refresh": {
+    "message": "تحديث"
+  },
+  "settings_login_btn": {
+    "message": "تسجيل الدخول"
+  },
+  "settings_logging_in": {
+    "message": "جارٍ الاتصال…"
+  },
+  "settings_probe_btn": {
+    "message": "فحص"
+  },
+  "settings_probing": {
+    "message": "جارٍ الفحص…"
+  },
+  "settings_open_tab": {
+    "message": "فتح في علامة تبويب"
+  },
+  "settings_autoload_label": {
+    "message": "تحميل القائمة تلقائيًا عند الفتح"
+  },
+  "err_unknown": {
+    "message": "خطأ غير معروف"
+  },
+  "err_instance_unreachable": {
+    "message": "تعذر الوصول إلى الخادم. تحقق من العنوان والاتصال."
+  },
+  "err_api_version_missing": {
+    "message": "لم يتم اكتشاف إصدار واجهة Lemmy."
+  },
+  "err_invalid_json": {
+    "message": "استجابة JSON غير صالحة."
+  },
+  "err_api_not_found": {
+    "message": "لم يُعثر على واجهة Lemmy. $1"
+  },
+  "err_permission_denied": {
+    "message": "تم رفض إذن الوصول إلى $1."
+  },
+  "banner_conn_verified_title": {
+    "message": "تم التحقق من الاتصال"
+  },
+  "banner_conn_verified_msg": {
+    "message": "استجابت واجهة Lemmy $1."
+  },
+  "banner_conn_ready_msg": {
+    "message": "واجهة Lemmy $1 متاحة."
+  },
+  "banner_verification_required": {
+    "message": "مطلوب تحقق"
+  },
+  "banner_probe_failed": {
+    "message": "فشل الفحص"
+  },
+  "err_credentials_required": {
+    "message": "اسم المستخدم وكلمة المرور مطلوبان."
+  },
+  "err_captcha_required": {
+    "message": "أدخل إجابة الكابتشا."
+  },
+  "err_captcha_requested": {
+    "message": "الخادم يطلب كابتشا."
+  },
+  "err_token_missing": {
+    "message": "تعذر الحصول على رمز الجلسة."
+  },
+  "err_captcha_fetch_failed": {
+    "message": "تعذر تحميل صورة الكابتشا."
+  },
+  "banner_logged_in_title": {
+    "message": "تم تسجيل الدخول"
+  },
+  "toast_logged_in": {
+    "message": "تم تسجيل الدخول."
+  },
+  "banner_login_failed": {
+    "message": "فشل تسجيل الدخول"
+  },
+  "banner_logged_out_title": {
+    "message": "تم تسجيل الخروج"
+  },
+  "banner_logged_out_msg": {
+    "message": "تمت إزالة رمز الجلسة."
+  },
+  "banner_session_expired_title": {
+    "message": "انتهت صلاحية الجلسة"
+  },
+  "banner_session_expired_msg": {
+    "message": "يرجى تسجيل الدخول مجددًا."
+  },
+  "int_title": {
+    "message": "التكاملات"
+  },
+  "int_toggle_title": {
+    "message": "تفعيل تكاملات Meshranium"
+  },
+  "int_toggle_aria": {
+    "message": "تفعيل التكاملات"
+  },
+  "int_sw_export_report": {
+    "message": "إنشاء تقرير إشراف"
+  },
+  "int_sw_documentize": {
+    "message": "إنشاء مستند"
+  },
+  "int_sw_send_details": {
+    "message": "إرسال التفاصيل"
+  },
+  "int_sw_summarize_llm": {
+    "message": "تلخيص (LLM)"
+  },
+  "int_ss_import_log": {
+    "message": "استيراد سجل الإشراف"
+  },
+  "int_ss_import_table": {
+    "message": "استيراد كجدول"
+  },
+  "int_send": {
+    "message": "إرسال"
+  },
+  "int_send_mobile": {
+    "message": "إرسال (الجوال)"
+  },
+  "int_setup_title": {
+    "message": "الإعداد"
+  },
+  "int_setup_desktop": {
+    "message": "سطح المكتب"
+  },
+  "int_setup_desktop_1": {
+    "message": "ثبّت Meshranium Connect على هذا الحاسوب."
+  },
+  "int_setup_desktop_2": {
+    "message": "شغّله واتركه يعمل في شريط النظام."
+  },
+  "int_setup_desktop_3": {
+    "message": "يتصل هذا الامتداد به تلقائيًا."
+  },
+  "int_setup_mobile": {
+    "message": "الجوال"
+  },
+  "int_setup_mobile_1": {
+    "message": "ثبّت Meshranium Mobile على هاتفك."
+  },
+  "int_setup_mobile_2": {
+    "message": "قم بالإقران مرة واحدة عبر Meshranium Connect."
+  },
+  "int_err_no_permission": {
+    "message": "لم يُمنح إذن Meshranium."
+  },
+  "int_err_payload_large": {
+    "message": "البيانات كبيرة جدًا للنقل."
+  },
+  "int_err_connect_failed": {
+    "message": "تعذر الاتصال بـ Meshranium."
+  },
+  "int_status_title": {
+    "message": "حالة Meshranium"
+  },
+  "int_status_mobile_ready": {
+    "message": "النقل عبر الجوال جاهز."
+  },
+  "int_status_connected": {
+    "message": "Meshranium Connect متصل."
+  },
+  "int_err_enable_first": {
+    "message": "فعّل مفتاح التكاملات أولًا."
+  },
+  "int_err_no_items": {
+    "message": "لم يُعثر على سجلات إشراف أو تاريخ إجراءات للتصدير."
+  },
+  "int_mobile_started": {
+    "message": "بدأ النقل عبر الجوال إلى $1."
+  },
+  "int_err_transfer_failed": {
+    "message": "فشل النقل."
+  },
+  "int_exported_to": {
+    "message": "تم التصدير إلى $1."
+  },
+  "int_toast_native_denied": {
+    "message": "لم يُمنح إذن Native Messaging."
+  },
+  "settings_show_media_label": {
+    "message": "إظهار معاينات الوسائط في القائمة"
+  },
+  "modal_close": {
+    "message": "إغلاق"
+  },
+  "media_open_preview": {
+    "message": "فتح المعاينة"
+  },
+  "label_comments_count": {
+    "message": "$1 تعليقات"
+  },
+  "modlog_target_user": {
+    "message": "المستخدم المستهدف"
+  },
+  "modlog_reason": {
+    "message": "السبب"
+  },
+  "modlog_state_removed": {
+    "message": "مُزال"
+  },
+  "modlog_state_restored": {
+    "message": "مُستعاد"
+  },
+  "modlog_state_unlocked": {
+    "message": "مفتوح القفل"
+  },
+  "modlog_state_banned": {
+    "message": "محظور"
+  },
+  "modlog_state_unbanned": {
+    "message": "مرفوع الحظر"
+  },
+  "modlog_expires": {
+    "message": "ينتهي"
+  },
+  "int_err_app_not_running": {
+    "message": "التطبيق الهدف غير قيد التشغيل. افتحه ثم أعد المحاولة."
+  },
+  "int_err_host_missing": {
+    "message": "Meshranium Connect غير قيد التشغيل."
+  },
+  "int_err_timeout": {
+    "message": "انتهت مدة الاتصال. أعد المحاولة."
+  }
+}

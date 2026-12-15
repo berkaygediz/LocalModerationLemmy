@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title data-i18n="extensionName">LocalModeration for Lemmy</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="popup-body">
+    <h1 class="popup-brand">
+      <img
+        src="images/icon48.png"
+        alt="LocalModeration Logo"
+        draggable="false"
+      />
+      <span class="brand-text">
+        <a
+          class="brand-author"
+          href="https://github.com/berkaygediz"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Berkay Gediz</a
+        >
+        <span class="brand-name">LocalModeration</span>
+      </span>
+    </h1>
+
+    <div class="popup-section">
+      <div class="toggle-container">
+        <span class="toggle-label"
+          ><b data-i18n="popup_lemmy_session">Lemmy Session</b></span
+        >
+        <span id="connectionDot" class="status-dot"></span>
+      </div>
+
+      <div class="counts">
+        <div class="count-box">
+          <span class="count-label" data-i18n="popup_instance">Instance</span>
+          <span class="count-value" id="popupInstance">lemmy.world</span>
+        </div>
+        <div class="count-box">
+          <span class="count-label" data-i18n="popup_account">Account</span>
+          <span
+            class="count-value"
+            id="popupAccount"
+            data-i18n="status_not_logged_in"
+            >Not logged in</span
+          >
+        </div>
+        <div class="count-box">
+          <span class="count-label" data-i18n="popup_managed_communities"
+            >Managed Communities</span
+          >
+          <span class="count-value" id="popupCommunityCount">0</span>
+        </div>
+        <div class="count-box">
+          <span class="count-label">Meshranium</span>
+          <span class="count-value popup-mesh-value"
+            ><span id="popupMeshraniumDot" class="meshranium-status-dot"></span
+          ></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="action-buttons">
+      <button id="openOptions">
+        <b data-i18n="popup_open_panel">Moderator Panel</b>
+      </button>
+    </div>
+
+    <div class="popup-eco" id="popupEcosystem">
+      <div class="eco-headline">
+        <a
+          href="https://github.com/berkaygediz"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><b>Berkay Gediz</b></a
+        >'s Ecosystem
+      </div>
+      <div class="eco-scroller">
+        <a
+          class="eco-card"
+          style="border-color: #40e0d0"
+          href="https://github.com/berkaygediz/meshranium-connect"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><span class="eco-title">Meshranium Connect</span
+          ><span class="eco-desc"
+            >A local, encrypted bridge that keeps browser extensions, desktop
+            apps and mobile devices connected.</span
+          ></a
+        >
+        <a
+          class="eco-card"
+          style="border-color: #3f5ebd"
+          href="https://github.com/berkaygediz/SolidWriting"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><span class="eco-title">SolidWriting</span
+          ><span class="eco-desc"
+            >A word processor for desktop, mobile and web with DOC, DOCX and ODT
+            support, handling 500,000+ page documents.</span
+          ></a
+        >
+        <a
+          class="eco-card"
+          style="border-color: #419c62"
+          href="https://github.com/berkaygediz/SolidSheets"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><span class="eco-title">SolidSheets</span
+          ><span class="eco-desc"
+            >A spreadsheet app for CSV, SSFS and XLSX files, with formulas,
+            charts and statistics.</span
+          ></a
+        >
+        <a
+          class="eco-card"
+          style="border-color: #9e9e24"
+          href="https://github.com/berkaygediz/PASPAS"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><span class="eco-title">PASPAS</span
+          ><span class="eco-desc"
+            >Cleans temporary files and registry leftovers, uninstalls programs
+            and tweaks Windows.</span
+          ></a
+        >
+        <a
+          class="eco-card"
+          style="border-color: #00707f"
+          href="https://github.com/berkaygediz/LiveReleaseGet"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><span class="eco-title">LiveReleaseGet</span
+          ><span class="eco-desc"
+            >Downloads the latest release of a project from GitHub, Codeberg or
+            Gitea.</span
+          ></a
+        >
+        <a
+          class="eco-card"
+          style="border-color: #1a7e4c"
+          href="https://github.com/berkaygediz/uKick"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><span class="eco-title">uKick</span
+          ><span class="eco-desc"
+            >All-in-one Kick extension to block channels, categories, tags &
+            chat. Sync remote lists. Boost volume, set quality, danmaku &
+            themes.</span
+          ></a
+        >
+        <a
+          class="eco-card"
+          style="border-color: #d4a90a"
+          href="https://github.com/berkaygediz/uSozluk"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><span class="eco-title">uSozluk</span
+          ><span class="eco-desc"
+            >All-in-one Ekşi Sözlük extension to block users, topics and
+            entries. Auto-expand content, show linked images, advanced UI
+            settings.</span
+          ></a
+        >
+        <a
+          class="eco-card"
+          style="border-color: #5d6d7e"
+          href="https://github.com/berkaygediz/OBLOGARD"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><span class="eco-title">OBLOGARD</span
+          ><span class="eco-desc"
+            >A social article network with communities, comments, moderation and
+            a privacy system.</span
+          ></a
+        >
+        <a
+          class="eco-card"
+          style="border-color: #666666"
+          href="https://github.com/berkaygediz/universal-blocklist"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><span class="eco-title">Universal Blocklist</span
+          ><span class="eco-desc"
+            >Ready-to-import blocklists for search, YouTube, Kick, Twitch,
+            Reddit and Ekşi Sözlük.</span
+          ></a
+        >
+        <a
+          class="eco-card"
+          style="border-color: #cccccc"
+          href="https://github.com/berkaygediz/LocalModerationMatrix"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><span class="eco-title">LocalModerationMatrix</span
+          ><span class="eco-desc"
+            >A moderation toolkit for bulk message, media and sticker cleanup in
+            Matrix rooms.</span
+          ></a
+        >
+        <a
+          class="eco-card"
+          style="border-color: #e8b876"
+          href="https://github.com/berkaygediz/LocalModerationLemmy"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><span class="eco-title">LocalModerationLemmy</span
+          ><span class="eco-desc"
+            >A local-first Lemmy workspace with a report queue, keyword rules
+            and modlog history.</span
+          ></a
+        >
+      </div>
+    </div>
+
+    <script src="modules/core/i18n.js"></script>
+    <script src="modules/integrations/meshraniumStatus.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

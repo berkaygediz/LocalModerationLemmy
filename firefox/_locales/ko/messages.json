@@ -1,0 +1,764 @@
+{
+  "extensionName": {
+    "message": "LocalModeration for Lemmy"
+  },
+  "extensionDescription": {
+    "message": "Lemmy 중재자를 위한 로컬 중재 작업 공간, 영구 키워드 규칙 세트 및 Meshranium 연동."
+  },
+  "popup_lemmy_session": {
+    "message": "Lemmy 세션"
+  },
+  "popup_instance": {
+    "message": "인스턴스"
+  },
+  "popup_account": {
+    "message": "계정"
+  },
+  "popup_managed_communities": {
+    "message": "관리 중인 커뮤니티"
+  },
+  "popup_open_panel": {
+    "message": "중재자 패널"
+  },
+  "status_not_logged_in": {
+    "message": "로그인되지 않음"
+  },
+  "status_verification_pending": {
+    "message": "인증 대기 중"
+  },
+  "status_session_open": {
+    "message": "로그인됨"
+  },
+  "status_unreadable": {
+    "message": "상태를 읽을 수 없음"
+  },
+  "mesh_status_checking": {
+    "message": "확인 중"
+  },
+  "mesh_status_mobile": {
+    "message": "모바일 (딥링크)"
+  },
+  "mesh_status_off": {
+    "message": "꺼짐"
+  },
+  "mesh_status_no_permission": {
+    "message": "권한 없음"
+  },
+  "mesh_status_connected": {
+    "message": "연결됨"
+  },
+  "mesh_status_host_open": {
+    "message": "호스트 열림"
+  },
+  "account_login": {
+    "message": "로그인"
+  },
+  "account_session_closed": {
+    "message": "로그아웃됨"
+  },
+  "account_session_active": {
+    "message": "세션"
+  },
+  "account_settings": {
+    "message": "설정"
+  },
+  "account_logout": {
+    "message": "로그아웃"
+  },
+  "nav_workspace_aria": {
+    "message": "작업 공간"
+  },
+  "nav_queue": {
+    "message": "대기열"
+  },
+  "nav_rules": {
+    "message": "규칙 세트"
+  },
+  "nav_history": {
+    "message": "기록"
+  },
+  "nav_settings": {
+    "message": "설정"
+  },
+  "queue_tabs_aria": {
+    "message": "대기열 탭"
+  },
+  "qtab_all": {
+    "message": "전체"
+  },
+  "qtab_reports": {
+    "message": "신고"
+  },
+  "qtab_matches": {
+    "message": "규칙 일치"
+  },
+  "qtab_content": {
+    "message": "콘텐츠"
+  },
+  "qtab_modlog": {
+    "message": "모드 로그"
+  },
+  "queue_community_aria": {
+    "message": "커뮤니티 필터"
+  },
+  "queue_all_communities": {
+    "message": "내 모든 커뮤니티"
+  },
+  "queue_kind_aria": {
+    "message": "콘텐츠 유형"
+  },
+  "queue_kind_both": {
+    "message": "전체"
+  },
+  "queue_kind_posts": {
+    "message": "게시물"
+  },
+  "queue_kind_comments": {
+    "message": "댓글"
+  },
+  "queue_sort_aria": {
+    "message": "정렬"
+  },
+  "queue_sort_new": {
+    "message": "최신"
+  },
+  "queue_sort_hot": {
+    "message": "인기"
+  },
+  "queue_sort_active": {
+    "message": "활동순"
+  },
+  "queue_modlog_action_aria": {
+    "message": "모드 로그 작업"
+  },
+  "queue_modlog_all": {
+    "message": "모든 작업"
+  },
+  "queue_modlog_remove_post": {
+    "message": "게시물 삭제"
+  },
+  "queue_modlog_remove_comment": {
+    "message": "댓글 삭제"
+  },
+  "queue_modlog_lock_post": {
+    "message": "게시물 잠금"
+  },
+  "queue_modlog_ban_community": {
+    "message": "커뮤니티 차단"
+  },
+  "queue_page_size_aria": {
+    "message": "페이지 크기"
+  },
+  "queue_refresh_title": {
+    "message": "새로고침"
+  },
+  "pagination_prev": {
+    "message": "이전"
+  },
+  "pagination_next": {
+    "message": "다음"
+  },
+  "pagination_page": {
+    "message": "$1페이지"
+  },
+  "pagination_range_page": {
+    "message": "$1–$2  |  $3페이지"
+  },
+  "pagination_page_of": {
+    "message": "$1 / $2페이지"
+  },
+  "sidebar_communities": {
+    "message": "커뮤니티"
+  },
+  "sidebar_refresh_communities_title": {
+    "message": "커뮤니티 새로고침"
+  },
+  "sidebar_summary": {
+    "message": "요약"
+  },
+  "sidebar_open_reports": {
+    "message": "열린 신고"
+  },
+  "sidebar_actions_7d": {
+    "message": "최근 7일 작업"
+  },
+  "sidebar_active_ruleset": {
+    "message": "활성 규칙 세트"
+  },
+  "sidebar_none": {
+    "message": "없음"
+  },
+  "sidebar_login_hint": {
+    "message": "설정에서 로그인하세요."
+  },
+  "queue_empty_autoload_title": {
+    "message": "자동 불러오기 꺼짐"
+  },
+  "queue_empty_autoload_desc": {
+    "message": "데이터를 가져오려면 버튼을 누르세요."
+  },
+  "queue_load_btn": {
+    "message": "대기열 불러오기"
+  },
+  "queue_empty_signed_out_desc": {
+    "message": "설정 탭에서 Lemmy 계정으로 로그인하세요."
+  },
+  "queue_empty_clean_title": {
+    "message": "대기열이 비어 있음"
+  },
+  "queue_empty_clean_all_desc": {
+    "message": "대기 중인 신고나 규칙 일치가 없습니다."
+  },
+  "queue_empty_clean_reports_desc": {
+    "message": "대기 중인 신고가 없습니다."
+  },
+  "queue_empty_no_terms_title": {
+    "message": "활성 검색어 없음"
+  },
+  "queue_empty_no_terms_desc": {
+    "message": "규칙 세트 탭에서 검색어를 추가하세요."
+  },
+  "queue_empty_no_matches_title": {
+    "message": "일치 없음"
+  },
+  "queue_empty_no_matches_desc": {
+    "message": "이 페이지에서 활성 규칙 세트와 일치하는 콘텐츠가 없습니다."
+  },
+  "queue_empty_no_content_title": {
+    "message": "콘텐츠 없음"
+  },
+  "queue_empty_no_content_desc": {
+    "message": "선택한 조건과 일치하는 항목이 없습니다."
+  },
+  "queue_empty_no_communities_title": {
+    "message": "커뮤니티 없음"
+  },
+  "queue_empty_no_communities_desc": {
+    "message": "관리 중인 커뮤니티를 찾을 수 없습니다."
+  },
+  "queue_empty_no_records_title": {
+    "message": "기록 없음"
+  },
+  "queue_empty_no_records_desc": {
+    "message": "관리 중인 커뮤니티에서 이 필터와 일치하는 기록이 없습니다."
+  },
+  "queue_err_load": {
+    "message": "대기열을 불러올 수 없습니다"
+  },
+  "queue_err_reports": {
+    "message": "신고를 불러올 수 없습니다"
+  },
+  "queue_err_scan": {
+    "message": "스캔 실패"
+  },
+  "queue_err_content": {
+    "message": "콘텐츠를 불러올 수 없습니다"
+  },
+  "queue_err_modlog": {
+    "message": "모드 로그를 불러올 수 없습니다"
+  },
+  "action_approve": {
+    "message": "승인"
+  },
+  "action_remove": {
+    "message": "삭제"
+  },
+  "action_lock": {
+    "message": "잠금"
+  },
+  "action_unlock": {
+    "message": "잠금 해제"
+  },
+  "action_copy_link": {
+    "message": "링크 복사"
+  },
+  "action_open": {
+    "message": "열기"
+  },
+  "label_reporter": {
+    "message": "신고자 @$1: $2"
+  },
+  "label_match": {
+    "message": "일치: $1"
+  },
+  "label_locked": {
+    "message": "잠김"
+  },
+  "label_post": {
+    "message": "게시물"
+  },
+  "label_comment": {
+    "message": "댓글"
+  },
+  "label_user": {
+    "message": "사용자"
+  },
+  "label_moderator": {
+    "message": "중재자"
+  },
+  "toast_link_copied": {
+    "message": "링크가 복사되었습니다."
+  },
+  "toast_link_copy_failed": {
+    "message": "링크를 복사할 수 없습니다."
+  },
+  "toast_report_resolved": {
+    "message": "신고가 승인되었습니다."
+  },
+  "history_report_resolved": {
+    "message": "신고 승인됨"
+  },
+  "history_report_reopened": {
+    "message": "신고 다시 열림"
+  },
+  "toast_missing_content_id": {
+    "message": "콘텐츠 ID를 찾을 수 없습니다."
+  },
+  "prompt_reason": {
+    "message": "사유 (선택 사항):"
+  },
+  "confirm_lock_toggle": {
+    "message": "잠금 상태를 변경할까요?"
+  },
+  "confirm_remove_content": {
+    "message": "이 콘텐츠를 삭제할까요?"
+  },
+  "toast_action_applied": {
+    "message": "작업이 적용되었습니다."
+  },
+  "history_post_unlocked": {
+    "message": "게시물 잠금 해제됨"
+  },
+  "history_post_locked": {
+    "message": "게시물 잠김"
+  },
+  "history_post_removed": {
+    "message": "게시물 삭제됨"
+  },
+  "history_comment_removed": {
+    "message": "댓글 삭제됨"
+  },
+  "toast_login_first": {
+    "message": "먼저 로그인하세요."
+  },
+  "toast_communities_refreshed": {
+    "message": "$1개 커뮤니티를 새로고침했습니다."
+  },
+  "rules_title": {
+    "message": "규칙 세트"
+  },
+  "rules_import": {
+    "message": "가져오기"
+  },
+  "rules_export": {
+    "message": "내보내기"
+  },
+  "rules_name_label": {
+    "message": "세트 이름"
+  },
+  "rules_name_placeholder": {
+    "message": "예: 스팸 필터"
+  },
+  "rules_scope_label": {
+    "message": "범위"
+  },
+  "rules_scope_global": {
+    "message": "모든 인스턴스"
+  },
+  "rules_scope_instance": {
+    "message": "활성 인스턴스"
+  },
+  "rules_status_label": {
+    "message": "상태"
+  },
+  "rules_status_enabled": {
+    "message": "사용"
+  },
+  "rules_status_disabled": {
+    "message": "사용 안 함"
+  },
+  "rules_terms_label": {
+    "message": "검색어"
+  },
+  "rules_terms_hint": {
+    "message": " |  한 줄에 하나씩"
+  },
+  "rules_terms_placeholder": {
+    "message": "spam\n원치 않는 링크"
+  },
+  "rules_save": {
+    "message": "저장"
+  },
+  "rules_update": {
+    "message": "업데이트"
+  },
+  "rules_clear": {
+    "message": "지우기"
+  },
+  "rules_saved_sets": {
+    "message": "저장된 세트"
+  },
+  "rules_set_count": {
+    "message": "$1개 세트"
+  },
+  "rules_empty_title": {
+    "message": "규칙 세트 없음"
+  },
+  "rules_empty_desc": {
+    "message": "새 규칙 세트를 추가하세요."
+  },
+  "rules_meta": {
+    "message": "$1개 검색어  |  $2"
+  },
+  "rules_selected": {
+    "message": "선택됨"
+  },
+  "rules_use": {
+    "message": "사용"
+  },
+  "rules_edit": {
+    "message": "편집"
+  },
+  "rules_delete": {
+    "message": "삭제"
+  },
+  "rules_toast_activated": {
+    "message": "활성 규칙 세트가 업데이트되었습니다."
+  },
+  "rules_toast_enter_name": {
+    "message": "세트 이름을 입력하세요."
+  },
+  "rules_toast_saved": {
+    "message": "규칙 세트가 저장되었습니다."
+  },
+  "rules_toast_keep_one": {
+    "message": "최소 하나의 규칙 세트가 남아 있어야 합니다."
+  },
+  "rules_confirm_delete": {
+    "message": "“$1”을(를) 삭제할까요?"
+  },
+  "rules_imported_name": {
+    "message": "가져온 필터"
+  },
+  "rules_default_set_name": {
+    "message": "세트 $1"
+  },
+  "rules_err_invalid_file": {
+    "message": "잘못된 규칙 파일입니다."
+  },
+  "rules_toast_imported": {
+    "message": "$1개 세트를 가져왔습니다."
+  },
+  "history_title": {
+    "message": "작업 기록"
+  },
+  "history_export": {
+    "message": "내보내기"
+  },
+  "history_period_label": {
+    "message": "기간"
+  },
+  "history_period_7": {
+    "message": "최근 7일"
+  },
+  "history_period_15": {
+    "message": "최근 15일"
+  },
+  "history_period_30": {
+    "message": "최근 30일"
+  },
+  "history_period_90": {
+    "message": "최근 90일"
+  },
+  "history_period_365": {
+    "message": "최근 365일"
+  },
+  "history_period_all": {
+    "message": "전체"
+  },
+  "history_page_size_label": {
+    "message": "페이지 크기"
+  },
+  "history_empty_desc": {
+    "message": "선택한 기간에 기록된 작업이 없습니다."
+  },
+  "settings_instance_login_title": {
+    "message": "인스턴스 및 로그인"
+  },
+  "settings_instance_label": {
+    "message": "인스턴스"
+  },
+  "settings_instance_preset_aria": {
+    "message": "기본 인스턴스"
+  },
+  "settings_custom_address": {
+    "message": "사용자 지정 주소..."
+  },
+  "settings_custom_instances_group": {
+    "message": "사용자 지정 인스턴스"
+  },
+  "settings_builtin_instances_group": {
+    "message": "사전 승인된 인스턴스"
+  },
+  "settings_custom_instance_hint": {
+    "message": "임의의 Lemmy 인스턴스 URL(https:// 또는 http://)을 입력할 수 있습니다. 권한은 확인 또는 로그인 시에만 요청됩니다."
+  },
+  "settings_save_custom_btn": {
+    "message": "목록에 저장"
+  },
+  "settings_remove_custom_btn": {
+    "message": "삭제"
+  },
+  "toast_custom_instance_saved": {
+    "message": "사용자 지정 인스턴스가 저장되었습니다."
+  },
+  "toast_custom_instance_removed": {
+    "message": "사용자 지정 인스턴스가 삭제되었습니다."
+  },
+  "settings_username_label": {
+    "message": "사용자 이름 / 이메일"
+  },
+  "settings_password_label": {
+    "message": "비밀번호"
+  },
+  "settings_totp_label": {
+    "message": "2단계 인증 코드"
+  },
+  "settings_totp_placeholder": {
+    "message": "선택 사항"
+  },
+  "settings_captcha_title": {
+    "message": "Lemmy CAPTCHA"
+  },
+  "settings_captcha_placeholder": {
+    "message": "이미지 답변"
+  },
+  "settings_refresh": {
+    "message": "새로고침"
+  },
+  "settings_login_btn": {
+    "message": "로그인"
+  },
+  "settings_logging_in": {
+    "message": "연결 중…"
+  },
+  "settings_probe_btn": {
+    "message": "확인"
+  },
+  "settings_probing": {
+    "message": "확인 중…"
+  },
+  "settings_open_tab": {
+    "message": "새 탭에서 열기"
+  },
+  "settings_autoload_label": {
+    "message": "열 때 대기열 자동 불러오기"
+  },
+  "err_unknown": {
+    "message": "알 수 없는 오류"
+  },
+  "err_instance_unreachable": {
+    "message": "인스턴스에 연결할 수 없습니다. 서버 주소와 연결을 확인하세요."
+  },
+  "err_api_version_missing": {
+    "message": "Lemmy API 버전을 감지할 수 없습니다."
+  },
+  "err_invalid_json": {
+    "message": "잘못된 JSON 응답입니다."
+  },
+  "err_api_not_found": {
+    "message": "Lemmy API를 찾을 수 없습니다. $1"
+  },
+  "err_permission_denied": {
+    "message": "$1 접근 권한이 거부되었습니다."
+  },
+  "banner_conn_verified_title": {
+    "message": "연결 확인됨"
+  },
+  "banner_conn_verified_msg": {
+    "message": "Lemmy $1 API가 응답했습니다."
+  },
+  "banner_conn_ready_msg": {
+    "message": "Lemmy $1 API에 연결할 수 있습니다."
+  },
+  "banner_verification_required": {
+    "message": "인증 필요"
+  },
+  "banner_probe_failed": {
+    "message": "확인 실패"
+  },
+  "err_credentials_required": {
+    "message": "사용자 이름과 비밀번호가 필요합니다."
+  },
+  "err_captcha_required": {
+    "message": "CAPTCHA 답변을 입력하세요."
+  },
+  "err_captcha_requested": {
+    "message": "인스턴스에서 CAPTCHA를 요구합니다."
+  },
+  "err_token_missing": {
+    "message": "세션 토큰을 가져올 수 없습니다."
+  },
+  "err_captcha_fetch_failed": {
+    "message": "CAPTCHA 이미지를 불러올 수 없습니다."
+  },
+  "banner_logged_in_title": {
+    "message": "로그인됨"
+  },
+  "toast_logged_in": {
+    "message": "로그인되었습니다."
+  },
+  "banner_login_failed": {
+    "message": "로그인 실패"
+  },
+  "banner_logged_out_title": {
+    "message": "로그아웃됨"
+  },
+  "banner_logged_out_msg": {
+    "message": "세션 토큰이 제거되었습니다."
+  },
+  "banner_session_expired_title": {
+    "message": "세션 만료됨"
+  },
+  "banner_session_expired_msg": {
+    "message": "다시 로그인하세요."
+  },
+  "int_title": {
+    "message": "연동"
+  },
+  "int_toggle_title": {
+    "message": "Meshranium 연동 사용"
+  },
+  "int_toggle_aria": {
+    "message": "연동 사용"
+  },
+  "int_sw_export_report": {
+    "message": "중재 보고서 만들기"
+  },
+  "int_sw_documentize": {
+    "message": "문서 만들기"
+  },
+  "int_sw_send_details": {
+    "message": "세부 정보 보내기"
+  },
+  "int_sw_summarize_llm": {
+    "message": "요약 (LLM)"
+  },
+  "int_ss_import_log": {
+    "message": "중재 로그 가져오기"
+  },
+  "int_ss_import_table": {
+    "message": "표로 가져오기"
+  },
+  "int_send": {
+    "message": "보내기"
+  },
+  "int_send_mobile": {
+    "message": "보내기 (모바일)"
+  },
+  "int_setup_title": {
+    "message": "설정"
+  },
+  "int_setup_desktop": {
+    "message": "데스크톱"
+  },
+  "int_setup_desktop_1": {
+    "message": "이 컴퓨터에 Meshranium Connect를 설치하세요."
+  },
+  "int_setup_desktop_2": {
+    "message": "실행하고 시스템 트레이에 유지하세요."
+  },
+  "int_setup_desktop_3": {
+    "message": "이 확장 프로그램이 자동으로 연결됩니다."
+  },
+  "int_setup_mobile": {
+    "message": "모바일"
+  },
+  "int_setup_mobile_1": {
+    "message": "휴대폰에 Meshranium Mobile을 설치하세요."
+  },
+  "int_setup_mobile_2": {
+    "message": "Meshranium Connect를 통해 한 번 페어링하세요."
+  },
+  "int_err_no_permission": {
+    "message": "Meshranium 권한이 허용되지 않았습니다."
+  },
+  "int_err_payload_large": {
+    "message": "전송하기에 데이터가 너무 큽니다."
+  },
+  "int_err_connect_failed": {
+    "message": "Meshranium에 연결할 수 없습니다."
+  },
+  "int_status_title": {
+    "message": "Meshranium 상태"
+  },
+  "int_status_mobile_ready": {
+    "message": "모바일 전송 준비됨."
+  },
+  "int_status_connected": {
+    "message": "Meshranium Connect 연결됨."
+  },
+  "int_err_enable_first": {
+    "message": "먼저 연동 스위치를 켜세요."
+  },
+  "int_err_no_items": {
+    "message": "내보낼 모드 로그나 작업 기록이 없습니다."
+  },
+  "int_mobile_started": {
+    "message": "$1 모바일 전송을 시작했습니다."
+  },
+  "int_err_transfer_failed": {
+    "message": "전송 실패."
+  },
+  "int_exported_to": {
+    "message": "$1(으)로 내보냈습니다."
+  },
+  "int_toast_native_denied": {
+    "message": "Native Messaging 권한이 허용되지 않았습니다."
+  },
+  "settings_show_media_label": {
+    "message": "대기열에 미디어 미리보기 표시"
+  },
+  "modal_close": {
+    "message": "닫기"
+  },
+  "media_open_preview": {
+    "message": "미리보기 열기"
+  },
+  "label_comments_count": {
+    "message": "댓글 $1개"
+  },
+  "modlog_target_user": {
+    "message": "대상 사용자"
+  },
+  "modlog_reason": {
+    "message": "사유"
+  },
+  "modlog_state_removed": {
+    "message": "삭제됨"
+  },
+  "modlog_state_restored": {
+    "message": "복구됨"
+  },
+  "modlog_state_unlocked": {
+    "message": "잠금 해제됨"
+  },
+  "modlog_state_banned": {
+    "message": "차단됨"
+  },
+  "modlog_state_unbanned": {
+    "message": "차단 해제됨"
+  },
+  "modlog_expires": {
+    "message": "만료"
+  },
+  "int_err_app_not_running": {
+    "message": "대상 앱이 실행 중이 아닙니다. 실행한 뒤 다시 시도하세요."
+  },
+  "int_err_host_missing": {
+    "message": "Meshranium Connect가 실행 중이 아닙니다."
+  },
+  "int_err_timeout": {
+    "message": "연결 시간이 초과되었습니다. 다시 시도하세요."
+  }
+}

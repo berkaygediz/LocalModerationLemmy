@@ -1,0 +1,764 @@
+{
+  "extensionName": {
+    "message": "LocalModeration for Lemmy"
+  },
+  "extensionDescription": {
+    "message": "Lokaler Moderationsbereich, dauerhafte Schlüsselwort-Regelsätze und Meshranium-Integration für Lemmy-Moderatoren."
+  },
+  "popup_lemmy_session": {
+    "message": "Lemmy-Sitzung"
+  },
+  "popup_instance": {
+    "message": "Instanz"
+  },
+  "popup_account": {
+    "message": "Konto"
+  },
+  "popup_managed_communities": {
+    "message": "Verwaltete Communitys"
+  },
+  "popup_open_panel": {
+    "message": "Moderationspanel"
+  },
+  "status_not_logged_in": {
+    "message": "Nicht angemeldet"
+  },
+  "status_verification_pending": {
+    "message": "Verifizierung ausstehend"
+  },
+  "status_session_open": {
+    "message": "Angemeldet"
+  },
+  "status_unreadable": {
+    "message": "Status nicht lesbar"
+  },
+  "mesh_status_checking": {
+    "message": "Wird geprüft"
+  },
+  "mesh_status_mobile": {
+    "message": "Mobil (Deep-Link)"
+  },
+  "mesh_status_off": {
+    "message": "Aus"
+  },
+  "mesh_status_no_permission": {
+    "message": "Keine Berechtigung"
+  },
+  "mesh_status_connected": {
+    "message": "Verbunden"
+  },
+  "mesh_status_host_open": {
+    "message": "Host offen"
+  },
+  "account_login": {
+    "message": "Anmelden"
+  },
+  "account_session_closed": {
+    "message": "Abgemeldet"
+  },
+  "account_session_active": {
+    "message": "Sitzung"
+  },
+  "account_settings": {
+    "message": "Einstellungen"
+  },
+  "account_logout": {
+    "message": "Abmelden"
+  },
+  "nav_workspace_aria": {
+    "message": "Arbeitsbereich"
+  },
+  "nav_queue": {
+    "message": "Warteschlange"
+  },
+  "nav_rules": {
+    "message": "Regelsätze"
+  },
+  "nav_history": {
+    "message": "Verlauf"
+  },
+  "nav_settings": {
+    "message": "Einstellungen"
+  },
+  "queue_tabs_aria": {
+    "message": "Warteschlangen-Tabs"
+  },
+  "qtab_all": {
+    "message": "Alle"
+  },
+  "qtab_reports": {
+    "message": "Meldungen"
+  },
+  "qtab_matches": {
+    "message": "Regeltreffer"
+  },
+  "qtab_content": {
+    "message": "Inhalte"
+  },
+  "qtab_modlog": {
+    "message": "Modlog"
+  },
+  "queue_community_aria": {
+    "message": "Community-Filter"
+  },
+  "queue_all_communities": {
+    "message": "Alle meine Communitys"
+  },
+  "queue_kind_aria": {
+    "message": "Inhaltstyp"
+  },
+  "queue_kind_both": {
+    "message": "Alle"
+  },
+  "queue_kind_posts": {
+    "message": "Beiträge"
+  },
+  "queue_kind_comments": {
+    "message": "Kommentare"
+  },
+  "queue_sort_aria": {
+    "message": "Sortierung"
+  },
+  "queue_sort_new": {
+    "message": "Neueste"
+  },
+  "queue_sort_hot": {
+    "message": "Beliebt"
+  },
+  "queue_sort_active": {
+    "message": "Aktiv"
+  },
+  "queue_modlog_action_aria": {
+    "message": "Modlog-Aktion"
+  },
+  "queue_modlog_all": {
+    "message": "Alle Aktionen"
+  },
+  "queue_modlog_remove_post": {
+    "message": "Beitrag entfernt"
+  },
+  "queue_modlog_remove_comment": {
+    "message": "Kommentar entfernt"
+  },
+  "queue_modlog_lock_post": {
+    "message": "Beitrag gesperrt"
+  },
+  "queue_modlog_ban_community": {
+    "message": "Community-Sperre"
+  },
+  "queue_page_size_aria": {
+    "message": "Seitengröße"
+  },
+  "queue_refresh_title": {
+    "message": "Aktualisieren"
+  },
+  "pagination_prev": {
+    "message": "Zurück"
+  },
+  "pagination_next": {
+    "message": "Weiter"
+  },
+  "pagination_page": {
+    "message": "Seite $1"
+  },
+  "pagination_range_page": {
+    "message": "$1–$2  |  Seite $3"
+  },
+  "pagination_page_of": {
+    "message": "Seite $1 / $2"
+  },
+  "sidebar_communities": {
+    "message": "Communitys"
+  },
+  "sidebar_refresh_communities_title": {
+    "message": "Communitys aktualisieren"
+  },
+  "sidebar_summary": {
+    "message": "Übersicht"
+  },
+  "sidebar_open_reports": {
+    "message": "Offene Meldungen"
+  },
+  "sidebar_actions_7d": {
+    "message": "Aktionen (7 T.)"
+  },
+  "sidebar_active_ruleset": {
+    "message": "Aktiver Regelsatz"
+  },
+  "sidebar_none": {
+    "message": "Keiner"
+  },
+  "sidebar_login_hint": {
+    "message": "In den Einstellungen anmelden."
+  },
+  "queue_empty_autoload_title": {
+    "message": "Automatisches Laden aus"
+  },
+  "queue_empty_autoload_desc": {
+    "message": "Klicke auf die Schaltfläche, um Daten abzurufen."
+  },
+  "queue_load_btn": {
+    "message": "Warteschlange laden"
+  },
+  "queue_empty_signed_out_desc": {
+    "message": "Melde dich im Tab Einstellungen mit deinem Lemmy-Konto an."
+  },
+  "queue_empty_clean_title": {
+    "message": "Warteschlange leer"
+  },
+  "queue_empty_clean_all_desc": {
+    "message": "Keine offenen Meldungen oder Regeltreffer."
+  },
+  "queue_empty_clean_reports_desc": {
+    "message": "Keine offenen Meldungen."
+  },
+  "queue_empty_no_terms_title": {
+    "message": "Keine aktiven Begriffe"
+  },
+  "queue_empty_no_terms_desc": {
+    "message": "Füge im Tab Regelsätze Suchbegriffe hinzu."
+  },
+  "queue_empty_no_matches_title": {
+    "message": "Keine Treffer"
+  },
+  "queue_empty_no_matches_desc": {
+    "message": "Auf dieser Seite passt kein Inhalt zum aktiven Regelsatz."
+  },
+  "queue_empty_no_content_title": {
+    "message": "Kein Inhalt gefunden"
+  },
+  "queue_empty_no_content_desc": {
+    "message": "Keine Einträge entsprechen den gewählten Kriterien."
+  },
+  "queue_empty_no_communities_title": {
+    "message": "Keine Communitys"
+  },
+  "queue_empty_no_communities_desc": {
+    "message": "Keine moderierten Communitys gefunden."
+  },
+  "queue_empty_no_records_title": {
+    "message": "Keine Einträge"
+  },
+  "queue_empty_no_records_desc": {
+    "message": "Keine Einträge in deinen moderierten Communitys entsprechen diesen Filtern."
+  },
+  "queue_err_load": {
+    "message": "Warteschlange konnte nicht geladen werden"
+  },
+  "queue_err_reports": {
+    "message": "Meldungen konnten nicht geladen werden"
+  },
+  "queue_err_scan": {
+    "message": "Prüfung fehlgeschlagen"
+  },
+  "queue_err_content": {
+    "message": "Inhalte konnten nicht geladen werden"
+  },
+  "queue_err_modlog": {
+    "message": "Modlog konnte nicht geladen werden"
+  },
+  "action_approve": {
+    "message": "Genehmigen"
+  },
+  "action_remove": {
+    "message": "Entfernen"
+  },
+  "action_lock": {
+    "message": "Sperren"
+  },
+  "action_unlock": {
+    "message": "Entsperren"
+  },
+  "action_copy_link": {
+    "message": "Link kopieren"
+  },
+  "action_open": {
+    "message": "Öffnen"
+  },
+  "label_reporter": {
+    "message": "Gemeldet von @$1: $2"
+  },
+  "label_match": {
+    "message": "Treffer: $1"
+  },
+  "label_locked": {
+    "message": "Gesperrt"
+  },
+  "label_post": {
+    "message": "Beitrag"
+  },
+  "label_comment": {
+    "message": "Kommentar"
+  },
+  "label_user": {
+    "message": "Benutzer"
+  },
+  "label_moderator": {
+    "message": "Moderator"
+  },
+  "toast_link_copied": {
+    "message": "Link kopiert."
+  },
+  "toast_link_copy_failed": {
+    "message": "Link konnte nicht kopiert werden."
+  },
+  "toast_report_resolved": {
+    "message": "Meldung genehmigt."
+  },
+  "history_report_resolved": {
+    "message": "Meldung genehmigt"
+  },
+  "history_report_reopened": {
+    "message": "Meldung wieder geöffnet"
+  },
+  "toast_missing_content_id": {
+    "message": "Inhalts-ID nicht gefunden."
+  },
+  "prompt_reason": {
+    "message": "Grund (optional):"
+  },
+  "confirm_lock_toggle": {
+    "message": "Sperrstatus umschalten?"
+  },
+  "confirm_remove_content": {
+    "message": "Diesen Inhalt entfernen?"
+  },
+  "toast_action_applied": {
+    "message": "Aktion ausgeführt."
+  },
+  "history_post_unlocked": {
+    "message": "Beitrag entsperrt"
+  },
+  "history_post_locked": {
+    "message": "Beitrag gesperrt"
+  },
+  "history_post_removed": {
+    "message": "Beitrag entfernt"
+  },
+  "history_comment_removed": {
+    "message": "Kommentar entfernt"
+  },
+  "toast_login_first": {
+    "message": "Bitte zuerst anmelden."
+  },
+  "toast_communities_refreshed": {
+    "message": "$1 Communitys aktualisiert."
+  },
+  "rules_title": {
+    "message": "Regelsätze"
+  },
+  "rules_import": {
+    "message": "Importieren"
+  },
+  "rules_export": {
+    "message": "Exportieren"
+  },
+  "rules_name_label": {
+    "message": "Satzname"
+  },
+  "rules_name_placeholder": {
+    "message": "z. B. Spam-Filter"
+  },
+  "rules_scope_label": {
+    "message": "Bereich"
+  },
+  "rules_scope_global": {
+    "message": "Alle Instanzen"
+  },
+  "rules_scope_instance": {
+    "message": "Aktive Instanz"
+  },
+  "rules_status_label": {
+    "message": "Status"
+  },
+  "rules_status_enabled": {
+    "message": "Aktiv"
+  },
+  "rules_status_disabled": {
+    "message": "Inaktiv"
+  },
+  "rules_terms_label": {
+    "message": "Begriffe"
+  },
+  "rules_terms_hint": {
+    "message": " |  Ein Begriff pro Zeile"
+  },
+  "rules_terms_placeholder": {
+    "message": "spam\nunerwünschter Link"
+  },
+  "rules_save": {
+    "message": "Speichern"
+  },
+  "rules_update": {
+    "message": "Aktualisieren"
+  },
+  "rules_clear": {
+    "message": "Leeren"
+  },
+  "rules_saved_sets": {
+    "message": "Gespeicherte Sätze"
+  },
+  "rules_set_count": {
+    "message": "$1 Sätze"
+  },
+  "rules_empty_title": {
+    "message": "Keine Regelsätze"
+  },
+  "rules_empty_desc": {
+    "message": "Füge einen neuen Regelsatz hinzu."
+  },
+  "rules_meta": {
+    "message": "$1 Begriffe  |  $2"
+  },
+  "rules_selected": {
+    "message": "Ausgewählt"
+  },
+  "rules_use": {
+    "message": "Verwenden"
+  },
+  "rules_edit": {
+    "message": "Bearbeiten"
+  },
+  "rules_delete": {
+    "message": "Löschen"
+  },
+  "rules_toast_activated": {
+    "message": "Aktiver Regelsatz aktualisiert."
+  },
+  "rules_toast_enter_name": {
+    "message": "Gib einen Namen ein."
+  },
+  "rules_toast_saved": {
+    "message": "Regelsatz gespeichert."
+  },
+  "rules_toast_keep_one": {
+    "message": "Mindestens ein Regelsatz muss bleiben."
+  },
+  "rules_confirm_delete": {
+    "message": "„$1“ löschen?"
+  },
+  "rules_imported_name": {
+    "message": "Importierte Filter"
+  },
+  "rules_default_set_name": {
+    "message": "Satz $1"
+  },
+  "rules_err_invalid_file": {
+    "message": "Ungültige Regelsatz-Datei."
+  },
+  "rules_toast_imported": {
+    "message": "$1 Sätze importiert."
+  },
+  "history_title": {
+    "message": "Aktionsverlauf"
+  },
+  "history_export": {
+    "message": "Exportieren"
+  },
+  "history_period_label": {
+    "message": "Zeitraum"
+  },
+  "history_period_7": {
+    "message": "Letzte 7 Tage"
+  },
+  "history_period_15": {
+    "message": "Letzte 15 Tage"
+  },
+  "history_period_30": {
+    "message": "Letzte 30 Tage"
+  },
+  "history_period_90": {
+    "message": "Letzte 90 Tage"
+  },
+  "history_period_365": {
+    "message": "Letzte 365 Tage"
+  },
+  "history_period_all": {
+    "message": "Alle"
+  },
+  "history_page_size_label": {
+    "message": "Seitengröße"
+  },
+  "history_empty_desc": {
+    "message": "Keine Aktionen im gewählten Zeitraum."
+  },
+  "settings_instance_login_title": {
+    "message": "Instanz & Anmeldung"
+  },
+  "settings_instance_label": {
+    "message": "Instanz"
+  },
+  "settings_instance_preset_aria": {
+    "message": "Voreingestellte Instanz"
+  },
+  "settings_custom_address": {
+    "message": "Eigene Adresse..."
+  },
+  "settings_custom_instances_group": {
+    "message": "Eigene Instanzen"
+  },
+  "settings_builtin_instances_group": {
+    "message": "Vorautorisierte Instanzen"
+  },
+  "settings_custom_instance_hint": {
+    "message": "Gib eine beliebige Lemmy-Instanz-URL (https:// oder http://) ein. Der Zugriff wird erst beim Prüfen oder Anmelden angefragt."
+  },
+  "settings_save_custom_btn": {
+    "message": "In Liste speichern"
+  },
+  "settings_remove_custom_btn": {
+    "message": "Entfernen"
+  },
+  "toast_custom_instance_saved": {
+    "message": "Eigene Instanz gespeichert."
+  },
+  "toast_custom_instance_removed": {
+    "message": "Eigene Instanz entfernt."
+  },
+  "settings_username_label": {
+    "message": "Benutzername / E-Mail"
+  },
+  "settings_password_label": {
+    "message": "Passwort"
+  },
+  "settings_totp_label": {
+    "message": "2FA-Code"
+  },
+  "settings_totp_placeholder": {
+    "message": "Optional"
+  },
+  "settings_captcha_title": {
+    "message": "Lemmy-CAPTCHA"
+  },
+  "settings_captcha_placeholder": {
+    "message": "Antwort aus dem Bild"
+  },
+  "settings_refresh": {
+    "message": "Aktualisieren"
+  },
+  "settings_login_btn": {
+    "message": "Anmelden"
+  },
+  "settings_logging_in": {
+    "message": "Verbinde…"
+  },
+  "settings_probe_btn": {
+    "message": "Prüfen"
+  },
+  "settings_probing": {
+    "message": "Prüfe…"
+  },
+  "settings_open_tab": {
+    "message": "Im Tab öffnen"
+  },
+  "settings_autoload_label": {
+    "message": "Warteschlange beim Öffnen automatisch laden"
+  },
+  "err_unknown": {
+    "message": "Unbekannter Fehler"
+  },
+  "err_instance_unreachable": {
+    "message": "Instanz nicht erreichbar. Prüfe Adresse und Verbindung."
+  },
+  "err_api_version_missing": {
+    "message": "Lemmy-API-Version nicht erkannt."
+  },
+  "err_invalid_json": {
+    "message": "Ungültige JSON-Antwort."
+  },
+  "err_api_not_found": {
+    "message": "Lemmy-API nicht gefunden. $1"
+  },
+  "err_permission_denied": {
+    "message": "Zugriffsberechtigung für $1 verweigert."
+  },
+  "banner_conn_verified_title": {
+    "message": "Verbindung bestätigt"
+  },
+  "banner_conn_verified_msg": {
+    "message": "Lemmy $1 API hat geantwortet."
+  },
+  "banner_conn_ready_msg": {
+    "message": "Lemmy $1 API ist erreichbar."
+  },
+  "banner_verification_required": {
+    "message": "Verifizierung erforderlich"
+  },
+  "banner_probe_failed": {
+    "message": "Prüfung fehlgeschlagen"
+  },
+  "err_credentials_required": {
+    "message": "Benutzername und Passwort sind erforderlich."
+  },
+  "err_captcha_required": {
+    "message": "Gib die CAPTCHA-Antwort ein."
+  },
+  "err_captcha_requested": {
+    "message": "Instanz erfordert CAPTCHA."
+  },
+  "err_token_missing": {
+    "message": "Sitzungs-Token konnte nicht abgerufen werden."
+  },
+  "err_captcha_fetch_failed": {
+    "message": "CAPTCHA-Bild konnte nicht geladen werden."
+  },
+  "banner_logged_in_title": {
+    "message": "Angemeldet"
+  },
+  "toast_logged_in": {
+    "message": "Angemeldet."
+  },
+  "banner_login_failed": {
+    "message": "Anmeldung fehlgeschlagen"
+  },
+  "banner_logged_out_title": {
+    "message": "Abgemeldet"
+  },
+  "banner_logged_out_msg": {
+    "message": "Sitzungs-Token entfernt."
+  },
+  "banner_session_expired_title": {
+    "message": "Sitzung abgelaufen"
+  },
+  "banner_session_expired_msg": {
+    "message": "Bitte erneut anmelden."
+  },
+  "int_title": {
+    "message": "Integrationen"
+  },
+  "int_toggle_title": {
+    "message": "Meshranium-Integrationen aktivieren"
+  },
+  "int_toggle_aria": {
+    "message": "Integrationen aktivieren"
+  },
+  "int_sw_export_report": {
+    "message": "Moderationsbericht erstellen"
+  },
+  "int_sw_documentize": {
+    "message": "Dokument erstellen"
+  },
+  "int_sw_send_details": {
+    "message": "Details senden"
+  },
+  "int_sw_summarize_llm": {
+    "message": "Zusammenfassen (LLM)"
+  },
+  "int_ss_import_log": {
+    "message": "Moderationsprotokoll importieren"
+  },
+  "int_ss_import_table": {
+    "message": "Als Tabelle importieren"
+  },
+  "int_send": {
+    "message": "Senden"
+  },
+  "int_send_mobile": {
+    "message": "Senden (Mobil)"
+  },
+  "int_setup_title": {
+    "message": "Einrichtung"
+  },
+  "int_setup_desktop": {
+    "message": "Desktop"
+  },
+  "int_setup_desktop_1": {
+    "message": "Installiere Meshranium Connect auf diesem Computer."
+  },
+  "int_setup_desktop_2": {
+    "message": "Starte es und lasse es im Systemtray laufen."
+  },
+  "int_setup_desktop_3": {
+    "message": "Diese Erweiterung verbindet sich automatisch."
+  },
+  "int_setup_mobile": {
+    "message": "Mobil"
+  },
+  "int_setup_mobile_1": {
+    "message": "Installiere Meshranium Mobile auf deinem Telefon."
+  },
+  "int_setup_mobile_2": {
+    "message": "Einmalig über Meshranium Connect koppeln."
+  },
+  "int_err_no_permission": {
+    "message": "Meshranium-Berechtigung nicht erteilt."
+  },
+  "int_err_payload_large": {
+    "message": "Daten sind für die Übertragung zu groß."
+  },
+  "int_err_connect_failed": {
+    "message": "Verbindung zu Meshranium fehlgeschlagen."
+  },
+  "int_status_title": {
+    "message": "Meshranium-Status"
+  },
+  "int_status_mobile_ready": {
+    "message": "Mobile Übertragung bereit."
+  },
+  "int_status_connected": {
+    "message": "Meshranium Connect verbunden."
+  },
+  "int_err_enable_first": {
+    "message": "Aktiviere zuerst den Integrationen-Schalter."
+  },
+  "int_err_no_items": {
+    "message": "Keine Modlog- oder Verlaufseinträge zum Exportieren gefunden."
+  },
+  "int_mobile_started": {
+    "message": "Mobile Übertragung zu $1 gestartet."
+  },
+  "int_err_transfer_failed": {
+    "message": "Übertragung fehlgeschlagen."
+  },
+  "int_exported_to": {
+    "message": "Nach $1 exportiert."
+  },
+  "int_toast_native_denied": {
+    "message": "Native-Messaging-Berechtigung nicht erteilt."
+  },
+  "settings_show_media_label": {
+    "message": "Medienvorschau in der Warteschlange anzeigen"
+  },
+  "modal_close": {
+    "message": "Schließen"
+  },
+  "media_open_preview": {
+    "message": "Vorschau öffnen"
+  },
+  "label_comments_count": {
+    "message": "$1 Kommentare"
+  },
+  "modlog_target_user": {
+    "message": "Zielbenutzer"
+  },
+  "modlog_reason": {
+    "message": "Grund"
+  },
+  "modlog_state_removed": {
+    "message": "Entfernt"
+  },
+  "modlog_state_restored": {
+    "message": "Wiederhergestellt"
+  },
+  "modlog_state_unlocked": {
+    "message": "Entsperrt"
+  },
+  "modlog_state_banned": {
+    "message": "Gesperrt"
+  },
+  "modlog_state_unbanned": {
+    "message": "Entsperrt"
+  },
+  "modlog_expires": {
+    "message": "Läuft ab"
+  },
+  "int_err_app_not_running": {
+    "message": "Die Zielanwendung läuft nicht. Starte sie und versuche es erneut."
+  },
+  "int_err_host_missing": {
+    "message": "Meshranium Connect läuft nicht."
+  },
+  "int_err_timeout": {
+    "message": "Zeitüberschreitung bei der Verbindung. Versuche es erneut."
+  }
+}

@@ -1,0 +1,764 @@
+{
+  "extensionName": {
+    "message": "LocalModeration for Lemmy"
+  },
+  "extensionDescription": {
+    "message": "Lemmy moderatörleri için yerel moderasyon alanı, kalıcı kural setleri ve Meshranium entegrasyonu."
+  },
+  "popup_lemmy_session": {
+    "message": "Lemmy Oturumu"
+  },
+  "popup_instance": {
+    "message": "Instance"
+  },
+  "popup_account": {
+    "message": "Hesap"
+  },
+  "popup_managed_communities": {
+    "message": "Yönetilen Topluluk"
+  },
+  "popup_open_panel": {
+    "message": "Moderatör Paneli"
+  },
+  "status_not_logged_in": {
+    "message": "Giriş yapılmadı"
+  },
+  "status_verification_pending": {
+    "message": "Doğrulama bekleniyor"
+  },
+  "status_session_open": {
+    "message": "Oturum açık"
+  },
+  "status_unreadable": {
+    "message": "Durum okunamadı"
+  },
+  "mesh_status_checking": {
+    "message": "Denetleniyor"
+  },
+  "mesh_status_mobile": {
+    "message": "Mobil (Deep link)"
+  },
+  "mesh_status_off": {
+    "message": "Kapalı"
+  },
+  "mesh_status_no_permission": {
+    "message": "İzin yok"
+  },
+  "mesh_status_connected": {
+    "message": "Bağlı"
+  },
+  "mesh_status_host_open": {
+    "message": "Host açık"
+  },
+  "account_login": {
+    "message": "Giriş yap"
+  },
+  "account_session_closed": {
+    "message": "Oturum kapalı"
+  },
+  "account_session_active": {
+    "message": "oturum"
+  },
+  "account_settings": {
+    "message": "Ayarlar"
+  },
+  "account_logout": {
+    "message": "Çıkış yap"
+  },
+  "nav_workspace_aria": {
+    "message": "Çalışma Alanı"
+  },
+  "nav_queue": {
+    "message": "Kuyruk"
+  },
+  "nav_rules": {
+    "message": "Kural Setleri"
+  },
+  "nav_history": {
+    "message": "Geçmiş"
+  },
+  "nav_settings": {
+    "message": "Ayarlar"
+  },
+  "queue_tabs_aria": {
+    "message": "Kuyruk sekmeleri"
+  },
+  "qtab_all": {
+    "message": "Tümü"
+  },
+  "qtab_reports": {
+    "message": "Raporlananlar"
+  },
+  "qtab_matches": {
+    "message": "Kural Eşleşmeleri"
+  },
+  "qtab_content": {
+    "message": "İçerik"
+  },
+  "qtab_modlog": {
+    "message": "Modlog"
+  },
+  "queue_community_aria": {
+    "message": "Topluluk filtresi"
+  },
+  "queue_all_communities": {
+    "message": "Tüm topluluklarım"
+  },
+  "queue_kind_aria": {
+    "message": "İçerik türü"
+  },
+  "queue_kind_both": {
+    "message": "Tümü"
+  },
+  "queue_kind_posts": {
+    "message": "Gönderiler"
+  },
+  "queue_kind_comments": {
+    "message": "Yorumlar"
+  },
+  "queue_sort_aria": {
+    "message": "Sıralama"
+  },
+  "queue_sort_new": {
+    "message": "En yeni"
+  },
+  "queue_sort_hot": {
+    "message": "Popüler"
+  },
+  "queue_sort_active": {
+    "message": "Etkin"
+  },
+  "queue_modlog_action_aria": {
+    "message": "Modlog işlemi"
+  },
+  "queue_modlog_all": {
+    "message": "Tüm işlemler"
+  },
+  "queue_modlog_remove_post": {
+    "message": "Gönderi kaldırma"
+  },
+  "queue_modlog_remove_comment": {
+    "message": "Yorum kaldırma"
+  },
+  "queue_modlog_lock_post": {
+    "message": "Gönderi kilidi"
+  },
+  "queue_modlog_ban_community": {
+    "message": "Topluluk yasağı"
+  },
+  "queue_page_size_aria": {
+    "message": "Sayfa boyutu"
+  },
+  "queue_refresh_title": {
+    "message": "Yenile"
+  },
+  "pagination_prev": {
+    "message": "Önceki"
+  },
+  "pagination_next": {
+    "message": "Sonraki"
+  },
+  "pagination_page": {
+    "message": "Sayfa $1"
+  },
+  "pagination_range_page": {
+    "message": "$1–$2  |  Sayfa $3"
+  },
+  "pagination_page_of": {
+    "message": "Sayfa $1 / $2"
+  },
+  "sidebar_communities": {
+    "message": "Topluluklar"
+  },
+  "sidebar_refresh_communities_title": {
+    "message": "Toplulukları yenile"
+  },
+  "sidebar_summary": {
+    "message": "Özet"
+  },
+  "sidebar_open_reports": {
+    "message": "Açık rapor"
+  },
+  "sidebar_actions_7d": {
+    "message": "Son 7 gün işlem"
+  },
+  "sidebar_active_ruleset": {
+    "message": "Etkin kural seti"
+  },
+  "sidebar_none": {
+    "message": "Yok"
+  },
+  "sidebar_login_hint": {
+    "message": "Ayarlar’dan giriş yapın."
+  },
+  "queue_empty_autoload_title": {
+    "message": "Otomatik yükleme kapalı"
+  },
+  "queue_empty_autoload_desc": {
+    "message": "Verileri çekmek için düğmeye basın."
+  },
+  "queue_load_btn": {
+    "message": "Kuyruğu yükle"
+  },
+  "queue_empty_signed_out_desc": {
+    "message": "Ayarlar sekmesinden Lemmy hesabınızla giriş yapın."
+  },
+  "queue_empty_clean_title": {
+    "message": "Kuyruk temiz"
+  },
+  "queue_empty_clean_all_desc": {
+    "message": "Bekleyen rapor veya kural eşleşmesi yok."
+  },
+  "queue_empty_clean_reports_desc": {
+    "message": "Bekleyen rapor yok."
+  },
+  "queue_empty_no_terms_title": {
+    "message": "Etkin terim yok"
+  },
+  "queue_empty_no_terms_desc": {
+    "message": "Kural Setleri sekmesinden tarama terimleri ekleyin."
+  },
+  "queue_empty_no_matches_title": {
+    "message": "Eşleşme yok"
+  },
+  "queue_empty_no_matches_desc": {
+    "message": "Bu sayfada etkin kural setine uyan içerik bulunmadı."
+  },
+  "queue_empty_no_content_title": {
+    "message": "İçerik bulunamadı"
+  },
+  "queue_empty_no_content_desc": {
+    "message": "Seçilen ölçütlere uygun öğe yok."
+  },
+  "queue_empty_no_communities_title": {
+    "message": "Topluluk yok"
+  },
+  "queue_empty_no_communities_desc": {
+    "message": "Yönetilen topluluk bulunamadı."
+  },
+  "queue_empty_no_records_title": {
+    "message": "Kayıt yok"
+  },
+  "queue_empty_no_records_desc": {
+    "message": "Yönetilen topluluklarda bu filtrelere uyan kayıt bulunamadı."
+  },
+  "queue_err_load": {
+    "message": "Kuyruk yüklenemedi"
+  },
+  "queue_err_reports": {
+    "message": "Raporlar yüklenemedi"
+  },
+  "queue_err_scan": {
+    "message": "Tarama başarısız"
+  },
+  "queue_err_content": {
+    "message": "İçerikler yüklenemedi"
+  },
+  "queue_err_modlog": {
+    "message": "Modlog yüklenemedi"
+  },
+  "action_approve": {
+    "message": "Onayla"
+  },
+  "action_remove": {
+    "message": "Kaldır"
+  },
+  "action_lock": {
+    "message": "Kilitle"
+  },
+  "action_unlock": {
+    "message": "Kilidi aç"
+  },
+  "action_copy_link": {
+    "message": "Bağlantıyı kopyala"
+  },
+  "action_open": {
+    "message": "Aç"
+  },
+  "label_reporter": {
+    "message": "Raporlayan @$1: $2"
+  },
+  "label_match": {
+    "message": "Eşleşme: $1"
+  },
+  "label_locked": {
+    "message": "Kilitli"
+  },
+  "label_post": {
+    "message": "Gönderi"
+  },
+  "label_comment": {
+    "message": "Yorum"
+  },
+  "label_user": {
+    "message": "kullanıcı"
+  },
+  "label_moderator": {
+    "message": "moderatör"
+  },
+  "toast_link_copied": {
+    "message": "Bağlantı kopyalandı."
+  },
+  "toast_link_copy_failed": {
+    "message": "Bağlantı kopyalanamadı."
+  },
+  "toast_report_resolved": {
+    "message": "Rapor onaylandı."
+  },
+  "history_report_resolved": {
+    "message": "Rapor onaylandı"
+  },
+  "history_report_reopened": {
+    "message": "Rapor yeniden açıldı"
+  },
+  "toast_missing_content_id": {
+    "message": "İçerik kimliği bulunamadı."
+  },
+  "prompt_reason": {
+    "message": "Gerekçe (isteğe bağlı):"
+  },
+  "confirm_lock_toggle": {
+    "message": "Kilit durumu değiştirilsin mi?"
+  },
+  "confirm_remove_content": {
+    "message": "Bu içerik kaldırılsın mı?"
+  },
+  "toast_action_applied": {
+    "message": "İşlem uygulandı."
+  },
+  "history_post_unlocked": {
+    "message": "Gönderi kilidi açıldı"
+  },
+  "history_post_locked": {
+    "message": "Gönderi kilitlendi"
+  },
+  "history_post_removed": {
+    "message": "Gönderi kaldırıldı"
+  },
+  "history_comment_removed": {
+    "message": "Yorum kaldırıldı"
+  },
+  "toast_login_first": {
+    "message": "Önce giriş yapın."
+  },
+  "toast_communities_refreshed": {
+    "message": "$1 topluluk yenilendi."
+  },
+  "rules_title": {
+    "message": "Kural Setleri"
+  },
+  "rules_import": {
+    "message": "İçe aktar"
+  },
+  "rules_export": {
+    "message": "Dışa aktar"
+  },
+  "rules_name_label": {
+    "message": "Set adı"
+  },
+  "rules_name_placeholder": {
+    "message": "Örn. Spam filtresi"
+  },
+  "rules_scope_label": {
+    "message": "Kapsam"
+  },
+  "rules_scope_global": {
+    "message": "Tüm instance’lar"
+  },
+  "rules_scope_instance": {
+    "message": "Aktif instance"
+  },
+  "rules_status_label": {
+    "message": "Durum"
+  },
+  "rules_status_enabled": {
+    "message": "Etkin"
+  },
+  "rules_status_disabled": {
+    "message": "Kapalı"
+  },
+  "rules_terms_label": {
+    "message": "Terimler"
+  },
+  "rules_terms_hint": {
+    "message": " |  Her satıra bir terim"
+  },
+  "rules_terms_placeholder": {
+    "message": "spam\nistenmeyen bağlantı"
+  },
+  "rules_save": {
+    "message": "Kaydet"
+  },
+  "rules_update": {
+    "message": "Güncelle"
+  },
+  "rules_clear": {
+    "message": "Temizle"
+  },
+  "rules_saved_sets": {
+    "message": "Kayıtlı setler"
+  },
+  "rules_set_count": {
+    "message": "$1 set"
+  },
+  "rules_empty_title": {
+    "message": "Kural seti yok"
+  },
+  "rules_empty_desc": {
+    "message": "Yeni bir kural seti ekleyin."
+  },
+  "rules_meta": {
+    "message": "$1 terim  |  $2"
+  },
+  "rules_selected": {
+    "message": "Seçili"
+  },
+  "rules_use": {
+    "message": "Kullan"
+  },
+  "rules_edit": {
+    "message": "Düzenle"
+  },
+  "rules_delete": {
+    "message": "Sil"
+  },
+  "rules_toast_activated": {
+    "message": "Etkin kural seti güncellendi."
+  },
+  "rules_toast_enter_name": {
+    "message": "Set adı girin."
+  },
+  "rules_toast_saved": {
+    "message": "Kural seti kaydedildi."
+  },
+  "rules_toast_keep_one": {
+    "message": "En az bir kural seti kalmalı."
+  },
+  "rules_confirm_delete": {
+    "message": "“$1” silinsin mi?"
+  },
+  "rules_imported_name": {
+    "message": "İçe aktarılan filtreler"
+  },
+  "rules_default_set_name": {
+    "message": "Set $1"
+  },
+  "rules_err_invalid_file": {
+    "message": "Geçersiz kural dosyası."
+  },
+  "rules_toast_imported": {
+    "message": "$1 set içe aktarıldı."
+  },
+  "history_title": {
+    "message": "İşlem Geçmişi"
+  },
+  "history_export": {
+    "message": "Dışa aktar"
+  },
+  "history_period_label": {
+    "message": "Dönem"
+  },
+  "history_period_7": {
+    "message": "Son 7 gün"
+  },
+  "history_period_15": {
+    "message": "Son 15 gün"
+  },
+  "history_period_30": {
+    "message": "Son 30 gün"
+  },
+  "history_period_90": {
+    "message": "Son 90 gün"
+  },
+  "history_period_365": {
+    "message": "Son 365 gün"
+  },
+  "history_period_all": {
+    "message": "Tümü"
+  },
+  "history_page_size_label": {
+    "message": "Sayfa boyutu"
+  },
+  "history_empty_desc": {
+    "message": "Seçili dönemde işlem yapılmamış."
+  },
+  "settings_instance_login_title": {
+    "message": "Instance ve Giriş"
+  },
+  "settings_instance_label": {
+    "message": "Instance"
+  },
+  "settings_instance_preset_aria": {
+    "message": "Hazır instance"
+  },
+  "settings_custom_address": {
+    "message": "Özel adres..."
+  },
+  "settings_custom_instances_group": {
+    "message": "Özel Instance’lar"
+  },
+  "settings_builtin_instances_group": {
+    "message": "Ön Onaylı Instance’lar"
+  },
+  "settings_custom_instance_hint": {
+    "message": "Herhangi bir Lemmy instance adresi (https:// veya http://) girebilirsiniz. İzin yalnızca denetleme veya giriş sırasında istenir."
+  },
+  "settings_save_custom_btn": {
+    "message": "Listeye kaydet"
+  },
+  "settings_remove_custom_btn": {
+    "message": "Kaldır"
+  },
+  "toast_custom_instance_saved": {
+    "message": "Özel instance kaydedildi."
+  },
+  "toast_custom_instance_removed": {
+    "message": "Özel instance kaldırıldı."
+  },
+  "settings_username_label": {
+    "message": "Kullanıcı adı / e-posta"
+  },
+  "settings_password_label": {
+    "message": "Parola"
+  },
+  "settings_totp_label": {
+    "message": "İki aşamalı kod"
+  },
+  "settings_totp_placeholder": {
+    "message": "İsteğe bağlı"
+  },
+  "settings_captcha_title": {
+    "message": "Lemmy CAPTCHA"
+  },
+  "settings_captcha_placeholder": {
+    "message": "Görseldeki yanıt"
+  },
+  "settings_refresh": {
+    "message": "Yenile"
+  },
+  "settings_login_btn": {
+    "message": "Giriş yap"
+  },
+  "settings_logging_in": {
+    "message": "Bağlanıyor…"
+  },
+  "settings_probe_btn": {
+    "message": "Denetle"
+  },
+  "settings_probing": {
+    "message": "Denetleniyor…"
+  },
+  "settings_open_tab": {
+    "message": "Sekmede aç"
+  },
+  "settings_autoload_label": {
+    "message": "Açılışta kuyruğu otomatik yükle"
+  },
+  "err_unknown": {
+    "message": "Bilinmeyen hata"
+  },
+  "err_instance_unreachable": {
+    "message": "Instance’a erişilemiyor. Sunucu adresini ve bağlantıyı kontrol edin."
+  },
+  "err_api_version_missing": {
+    "message": "Lemmy API sürümü algılanmadı."
+  },
+  "err_invalid_json": {
+    "message": "Geçersiz JSON yanıtı."
+  },
+  "err_api_not_found": {
+    "message": "Lemmy API bulunamadı. $1"
+  },
+  "err_permission_denied": {
+    "message": "$1 erişim izni verilmedi."
+  },
+  "banner_conn_verified_title": {
+    "message": "Bağlantı doğrulandı"
+  },
+  "banner_conn_verified_msg": {
+    "message": "Lemmy $1 API yanıt verdi."
+  },
+  "banner_conn_ready_msg": {
+    "message": "Lemmy $1 API erişilebilir."
+  },
+  "banner_verification_required": {
+    "message": "Doğrulama gerekiyor"
+  },
+  "banner_probe_failed": {
+    "message": "Denetlenemedi"
+  },
+  "err_credentials_required": {
+    "message": "Kullanıcı adı ve parola gerekli."
+  },
+  "err_captcha_required": {
+    "message": "CAPTCHA yanıtını girin."
+  },
+  "err_captcha_requested": {
+    "message": "Instance CAPTCHA istiyor."
+  },
+  "err_token_missing": {
+    "message": "Oturum belirteci alınamadı."
+  },
+  "err_captcha_fetch_failed": {
+    "message": "CAPTCHA görseli alınamadı."
+  },
+  "banner_logged_in_title": {
+    "message": "Oturum açık"
+  },
+  "toast_logged_in": {
+    "message": "Oturum açıldı."
+  },
+  "banner_login_failed": {
+    "message": "Giriş yapılamadı"
+  },
+  "banner_logged_out_title": {
+    "message": "Çıkış yapıldı"
+  },
+  "banner_logged_out_msg": {
+    "message": "Oturum belirteci kaldırıldı."
+  },
+  "banner_session_expired_title": {
+    "message": "Oturum süresi dolmuş"
+  },
+  "banner_session_expired_msg": {
+    "message": "Yeniden giriş yapın."
+  },
+  "int_title": {
+    "message": "Entegrasyonlar"
+  },
+  "int_toggle_title": {
+    "message": "Meshranium entegrasyonlarını etkinleştir"
+  },
+  "int_toggle_aria": {
+    "message": "Entegrasyonları etkinleştir"
+  },
+  "int_sw_export_report": {
+    "message": "Moderasyon Raporu Oluştur"
+  },
+  "int_sw_documentize": {
+    "message": "Belge Oluştur"
+  },
+  "int_sw_send_details": {
+    "message": "Ayrıntıları Gönder"
+  },
+  "int_sw_summarize_llm": {
+    "message": "Özetle (LLM)"
+  },
+  "int_ss_import_log": {
+    "message": "Moderasyon Günlüğünü Aktar"
+  },
+  "int_ss_import_table": {
+    "message": "Tablo Olarak İçe Aktar"
+  },
+  "int_send": {
+    "message": "Gönder"
+  },
+  "int_send_mobile": {
+    "message": "Gönder (Mobil)"
+  },
+  "int_setup_title": {
+    "message": "Kurulum"
+  },
+  "int_setup_desktop": {
+    "message": "Masaüstü"
+  },
+  "int_setup_desktop_1": {
+    "message": "Bu bilgisayara Meshranium Connect’i kurun."
+  },
+  "int_setup_desktop_2": {
+    "message": "Başlatıp sistem tepsisinde açık bırakın."
+  },
+  "int_setup_desktop_3": {
+    "message": "Bu eklenti ona otomatik bağlanır."
+  },
+  "int_setup_mobile": {
+    "message": "Mobil"
+  },
+  "int_setup_mobile_1": {
+    "message": "Telefonunuza Meshranium Mobile’ı kurun."
+  },
+  "int_setup_mobile_2": {
+    "message": "Meshranium Connect üzerinden tek seferlik eşleştirin."
+  },
+  "int_err_no_permission": {
+    "message": "Meshranium izni verilmedi."
+  },
+  "int_err_payload_large": {
+    "message": "Aktarım için veri çok büyük."
+  },
+  "int_err_connect_failed": {
+    "message": "Meshranium bağlantısı kurulamadı."
+  },
+  "int_status_title": {
+    "message": "Meshranium durumu"
+  },
+  "int_status_mobile_ready": {
+    "message": "Mobil aktarım hazır."
+  },
+  "int_status_connected": {
+    "message": "Meshranium Connect bağlandı."
+  },
+  "int_err_enable_first": {
+    "message": "Önce Entegrasyonlar anahtarını açın."
+  },
+  "int_err_no_items": {
+    "message": "Aktarılacak modlog veya işlem geçmişi kaydı bulunamadı."
+  },
+  "int_mobile_started": {
+    "message": "$1 mobil aktarımı başlatıldı."
+  },
+  "int_err_transfer_failed": {
+    "message": "Aktarım başarısız."
+  },
+  "int_exported_to": {
+    "message": "$1 uygulamasına aktarıldı."
+  },
+  "int_toast_native_denied": {
+    "message": "Native Messaging izni verilmedi."
+  },
+  "settings_show_media_label": {
+    "message": "Kuyrukta medya önizlemelerini göster"
+  },
+  "modal_close": {
+    "message": "Kapat"
+  },
+  "media_open_preview": {
+    "message": "Önizlemeyi aç"
+  },
+  "label_comments_count": {
+    "message": "$1 yorum"
+  },
+  "modlog_target_user": {
+    "message": "Hedef kullanıcı"
+  },
+  "modlog_reason": {
+    "message": "Gerekçe"
+  },
+  "modlog_state_removed": {
+    "message": "Kaldırıldı"
+  },
+  "modlog_state_restored": {
+    "message": "Geri yüklendi"
+  },
+  "modlog_state_unlocked": {
+    "message": "Kilidi açıldı"
+  },
+  "modlog_state_banned": {
+    "message": "Yasaklandı"
+  },
+  "modlog_state_unbanned": {
+    "message": "Yasağı kaldırıldı"
+  },
+  "modlog_expires": {
+    "message": "Bitiş"
+  },
+  "int_err_app_not_running": {
+    "message": "Hedef uygulama açık değil. Açıp tekrar deneyin."
+  },
+  "int_err_host_missing": {
+    "message": "Meshranium Connect çalışmıyor."
+  },
+  "int_err_timeout": {
+    "message": "Bağlantı zaman aşımına uğradı. Tekrar deneyin."
+  }
+}

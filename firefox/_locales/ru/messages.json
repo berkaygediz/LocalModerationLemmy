@@ -1,0 +1,764 @@
+{
+  "extensionName": {
+    "message": "LocalModeration for Lemmy"
+  },
+  "extensionDescription": {
+    "message": "Локальное рабочее пространство модерации, постоянные наборы правил по ключевым словам и интеграция Meshranium для модераторов Lemmy."
+  },
+  "popup_lemmy_session": {
+    "message": "Сессия Lemmy"
+  },
+  "popup_instance": {
+    "message": "Инстанс"
+  },
+  "popup_account": {
+    "message": "Аккаунт"
+  },
+  "popup_managed_communities": {
+    "message": "Управляемые сообщества"
+  },
+  "popup_open_panel": {
+    "message": "Панель модератора"
+  },
+  "status_not_logged_in": {
+    "message": "Вход не выполнен"
+  },
+  "status_verification_pending": {
+    "message": "Ожидается проверка"
+  },
+  "status_session_open": {
+    "message": "Вход выполнен"
+  },
+  "status_unreadable": {
+    "message": "Не удалось прочитать статус"
+  },
+  "mesh_status_checking": {
+    "message": "Проверка"
+  },
+  "mesh_status_mobile": {
+    "message": "Мобильный (Deep link)"
+  },
+  "mesh_status_off": {
+    "message": "Выкл"
+  },
+  "mesh_status_no_permission": {
+    "message": "Нет разрешения"
+  },
+  "mesh_status_connected": {
+    "message": "Подключено"
+  },
+  "mesh_status_host_open": {
+    "message": "Хост открыт"
+  },
+  "account_login": {
+    "message": "Войти"
+  },
+  "account_session_closed": {
+    "message": "Не в сети"
+  },
+  "account_session_active": {
+    "message": "сессия"
+  },
+  "account_settings": {
+    "message": "Настройки"
+  },
+  "account_logout": {
+    "message": "Выйти"
+  },
+  "nav_workspace_aria": {
+    "message": "Рабочая область"
+  },
+  "nav_queue": {
+    "message": "Очередь"
+  },
+  "nav_rules": {
+    "message": "Правила"
+  },
+  "nav_history": {
+    "message": "История"
+  },
+  "nav_settings": {
+    "message": "Настройки"
+  },
+  "queue_tabs_aria": {
+    "message": "Вкладки очереди"
+  },
+  "qtab_all": {
+    "message": "Все"
+  },
+  "qtab_reports": {
+    "message": "Жалобы"
+  },
+  "qtab_matches": {
+    "message": "Совпадения"
+  },
+  "qtab_content": {
+    "message": "Контент"
+  },
+  "qtab_modlog": {
+    "message": "Модлог"
+  },
+  "queue_community_aria": {
+    "message": "Фильтр сообщества"
+  },
+  "queue_all_communities": {
+    "message": "Все мои сообщества"
+  },
+  "queue_kind_aria": {
+    "message": "Тип контента"
+  },
+  "queue_kind_both": {
+    "message": "Все"
+  },
+  "queue_kind_posts": {
+    "message": "Посты"
+  },
+  "queue_kind_comments": {
+    "message": "Комментарии"
+  },
+  "queue_sort_aria": {
+    "message": "Сортировка"
+  },
+  "queue_sort_new": {
+    "message": "Новые"
+  },
+  "queue_sort_hot": {
+    "message": "Популярные"
+  },
+  "queue_sort_active": {
+    "message": "Активные"
+  },
+  "queue_modlog_action_aria": {
+    "message": "Действие модлога"
+  },
+  "queue_modlog_all": {
+    "message": "Все действия"
+  },
+  "queue_modlog_remove_post": {
+    "message": "Удаление поста"
+  },
+  "queue_modlog_remove_comment": {
+    "message": "Удаление комментария"
+  },
+  "queue_modlog_lock_post": {
+    "message": "Блокировка поста"
+  },
+  "queue_modlog_ban_community": {
+    "message": "Бан в сообществе"
+  },
+  "queue_page_size_aria": {
+    "message": "Размер страницы"
+  },
+  "queue_refresh_title": {
+    "message": "Обновить"
+  },
+  "pagination_prev": {
+    "message": "Назад"
+  },
+  "pagination_next": {
+    "message": "Далее"
+  },
+  "pagination_page": {
+    "message": "Страница $1"
+  },
+  "pagination_range_page": {
+    "message": "$1–$2  |  Страница $3"
+  },
+  "pagination_page_of": {
+    "message": "Страница $1 / $2"
+  },
+  "sidebar_communities": {
+    "message": "Сообщества"
+  },
+  "sidebar_refresh_communities_title": {
+    "message": "Обновить сообщества"
+  },
+  "sidebar_summary": {
+    "message": "Сводка"
+  },
+  "sidebar_open_reports": {
+    "message": "Открытые жалобы"
+  },
+  "sidebar_actions_7d": {
+    "message": "Действия (7 дн.)"
+  },
+  "sidebar_active_ruleset": {
+    "message": "Активный набор"
+  },
+  "sidebar_none": {
+    "message": "Нет"
+  },
+  "sidebar_login_hint": {
+    "message": "Войдите в Настройках."
+  },
+  "queue_empty_autoload_title": {
+    "message": "Автозагрузка выключена"
+  },
+  "queue_empty_autoload_desc": {
+    "message": "Нажмите кнопку для загрузки данных."
+  },
+  "queue_load_btn": {
+    "message": "Загрузить очередь"
+  },
+  "queue_empty_signed_out_desc": {
+    "message": "Войдите в аккаунт Lemmy на вкладке Настройки."
+  },
+  "queue_empty_clean_title": {
+    "message": "Очередь пуста"
+  },
+  "queue_empty_clean_all_desc": {
+    "message": "Нет ожидающих жалоб или совпадений."
+  },
+  "queue_empty_clean_reports_desc": {
+    "message": "Нет ожидающих жалоб."
+  },
+  "queue_empty_no_terms_title": {
+    "message": "Нет активных терминов"
+  },
+  "queue_empty_no_terms_desc": {
+    "message": "Добавьте термины на вкладке Правила."
+  },
+  "queue_empty_no_matches_title": {
+    "message": "Нет совпадений"
+  },
+  "queue_empty_no_matches_desc": {
+    "message": "На этой странице нет контента, подходящего под активный набор."
+  },
+  "queue_empty_no_content_title": {
+    "message": "Контент не найден"
+  },
+  "queue_empty_no_content_desc": {
+    "message": "Нет элементов, соответствующих выбранным критериям."
+  },
+  "queue_empty_no_communities_title": {
+    "message": "Нет сообществ"
+  },
+  "queue_empty_no_communities_desc": {
+    "message": "Модерируемые сообщества не найдены."
+  },
+  "queue_empty_no_records_title": {
+    "message": "Нет записей"
+  },
+  "queue_empty_no_records_desc": {
+    "message": "В ваших сообществах нет записей по этим фильтрам."
+  },
+  "queue_err_load": {
+    "message": "Не удалось загрузить очередь"
+  },
+  "queue_err_reports": {
+    "message": "Не удалось загрузить жалобы"
+  },
+  "queue_err_scan": {
+    "message": "Ошибка сканирования"
+  },
+  "queue_err_content": {
+    "message": "Не удалось загрузить контент"
+  },
+  "queue_err_modlog": {
+    "message": "Не удалось загрузить модлог"
+  },
+  "action_approve": {
+    "message": "Одобрить"
+  },
+  "action_remove": {
+    "message": "Удалить"
+  },
+  "action_lock": {
+    "message": "Закрыть"
+  },
+  "action_unlock": {
+    "message": "Открыть"
+  },
+  "action_copy_link": {
+    "message": "Копировать ссылку"
+  },
+  "action_open": {
+    "message": "Открыть"
+  },
+  "label_reporter": {
+    "message": "Жалоба от @$1: $2"
+  },
+  "label_match": {
+    "message": "Совпадение: $1"
+  },
+  "label_locked": {
+    "message": "Закрыто"
+  },
+  "label_post": {
+    "message": "Пост"
+  },
+  "label_comment": {
+    "message": "Комментарий"
+  },
+  "label_user": {
+    "message": "пользователь"
+  },
+  "label_moderator": {
+    "message": "модератор"
+  },
+  "toast_link_copied": {
+    "message": "Ссылка скопирована."
+  },
+  "toast_link_copy_failed": {
+    "message": "Не удалось скопировать ссылку."
+  },
+  "toast_report_resolved": {
+    "message": "Жалоба одобрена."
+  },
+  "history_report_resolved": {
+    "message": "Жалоба одобрена"
+  },
+  "history_report_reopened": {
+    "message": "Жалоба открыта снова"
+  },
+  "toast_missing_content_id": {
+    "message": "ID контента не найден."
+  },
+  "prompt_reason": {
+    "message": "Причина (необязательно):"
+  },
+  "confirm_lock_toggle": {
+    "message": "Изменить статус блокировки?"
+  },
+  "confirm_remove_content": {
+    "message": "Удалить этот контент?"
+  },
+  "toast_action_applied": {
+    "message": "Действие применено."
+  },
+  "history_post_unlocked": {
+    "message": "Пост открыт"
+  },
+  "history_post_locked": {
+    "message": "Пост закрыт"
+  },
+  "history_post_removed": {
+    "message": "Пост удалён"
+  },
+  "history_comment_removed": {
+    "message": "Комментарий удалён"
+  },
+  "toast_login_first": {
+    "message": "Сначала войдите."
+  },
+  "toast_communities_refreshed": {
+    "message": "Обновлено сообществ: $1."
+  },
+  "rules_title": {
+    "message": "Наборы правил"
+  },
+  "rules_import": {
+    "message": "Импорт"
+  },
+  "rules_export": {
+    "message": "Экспорт"
+  },
+  "rules_name_label": {
+    "message": "Название"
+  },
+  "rules_name_placeholder": {
+    "message": "Напр. Спам-фильтр"
+  },
+  "rules_scope_label": {
+    "message": "Область"
+  },
+  "rules_scope_global": {
+    "message": "Все инстансы"
+  },
+  "rules_scope_instance": {
+    "message": "Текущий инстанс"
+  },
+  "rules_status_label": {
+    "message": "Статус"
+  },
+  "rules_status_enabled": {
+    "message": "Включён"
+  },
+  "rules_status_disabled": {
+    "message": "Выключен"
+  },
+  "rules_terms_label": {
+    "message": "Термины"
+  },
+  "rules_terms_hint": {
+    "message": " |  По одному на строку"
+  },
+  "rules_terms_placeholder": {
+    "message": "spam\nнежелательная ссылка"
+  },
+  "rules_save": {
+    "message": "Сохранить"
+  },
+  "rules_update": {
+    "message": "Обновить"
+  },
+  "rules_clear": {
+    "message": "Очистить"
+  },
+  "rules_saved_sets": {
+    "message": "Сохранённые наборы"
+  },
+  "rules_set_count": {
+    "message": "Наборов: $1"
+  },
+  "rules_empty_title": {
+    "message": "Нет наборов правил"
+  },
+  "rules_empty_desc": {
+    "message": "Добавьте новый набор правил."
+  },
+  "rules_meta": {
+    "message": "Терминов: $1  |  $2"
+  },
+  "rules_selected": {
+    "message": "Выбран"
+  },
+  "rules_use": {
+    "message": "Выбрать"
+  },
+  "rules_edit": {
+    "message": "Изменить"
+  },
+  "rules_delete": {
+    "message": "Удалить"
+  },
+  "rules_toast_activated": {
+    "message": "Активный набор правил обновлён."
+  },
+  "rules_toast_enter_name": {
+    "message": "Введите название набора."
+  },
+  "rules_toast_saved": {
+    "message": "Набор правил сохранён."
+  },
+  "rules_toast_keep_one": {
+    "message": "Должен остаться хотя бы один набор правил."
+  },
+  "rules_confirm_delete": {
+    "message": "Удалить «$1»?"
+  },
+  "rules_imported_name": {
+    "message": "Импортированные фильтры"
+  },
+  "rules_default_set_name": {
+    "message": "Набор $1"
+  },
+  "rules_err_invalid_file": {
+    "message": "Неверный файл правил."
+  },
+  "rules_toast_imported": {
+    "message": "Импортировано наборов: $1."
+  },
+  "history_title": {
+    "message": "История действий"
+  },
+  "history_export": {
+    "message": "Экспорт"
+  },
+  "history_period_label": {
+    "message": "Период"
+  },
+  "history_period_7": {
+    "message": "Последние 7 дней"
+  },
+  "history_period_15": {
+    "message": "Последние 15 дней"
+  },
+  "history_period_30": {
+    "message": "Последние 30 дней"
+  },
+  "history_period_90": {
+    "message": "Последние 90 дней"
+  },
+  "history_period_365": {
+    "message": "Последние 365 дней"
+  },
+  "history_period_all": {
+    "message": "Все"
+  },
+  "history_page_size_label": {
+    "message": "Размер страницы"
+  },
+  "history_empty_desc": {
+    "message": "За выбранный период действий нет."
+  },
+  "settings_instance_login_title": {
+    "message": "Инстанс и вход"
+  },
+  "settings_instance_label": {
+    "message": "Инстанс"
+  },
+  "settings_instance_preset_aria": {
+    "message": "Готовый инстанс"
+  },
+  "settings_custom_address": {
+    "message": "Другой адрес..."
+  },
+  "settings_custom_instances_group": {
+    "message": "Пользовательские инстансы"
+  },
+  "settings_builtin_instances_group": {
+    "message": "Предавторизованные инстансы"
+  },
+  "settings_custom_instance_hint": {
+    "message": "Введите любой URL инстанса Lemmy (https:// или http://). Разрешение запрашивается только при проверке или входе."
+  },
+  "settings_save_custom_btn": {
+    "message": "Сохранить в список"
+  },
+  "settings_remove_custom_btn": {
+    "message": "Удалить"
+  },
+  "toast_custom_instance_saved": {
+    "message": "Пользовательский инстанс сохранён."
+  },
+  "toast_custom_instance_removed": {
+    "message": "Пользовательский инстанс удалён."
+  },
+  "settings_username_label": {
+    "message": "Имя пользователя / email"
+  },
+  "settings_password_label": {
+    "message": "Пароль"
+  },
+  "settings_totp_label": {
+    "message": "Код 2FA"
+  },
+  "settings_totp_placeholder": {
+    "message": "Необязательно"
+  },
+  "settings_captcha_title": {
+    "message": "CAPTCHA Lemmy"
+  },
+  "settings_captcha_placeholder": {
+    "message": "Ответ с картинки"
+  },
+  "settings_refresh": {
+    "message": "Обновить"
+  },
+  "settings_login_btn": {
+    "message": "Войти"
+  },
+  "settings_logging_in": {
+    "message": "Подключение…"
+  },
+  "settings_probe_btn": {
+    "message": "Проверить"
+  },
+  "settings_probing": {
+    "message": "Проверка…"
+  },
+  "settings_open_tab": {
+    "message": "Открыть во вкладке"
+  },
+  "settings_autoload_label": {
+    "message": "Автозагрузка очереди при открытии"
+  },
+  "err_unknown": {
+    "message": "Неизвестная ошибка"
+  },
+  "err_instance_unreachable": {
+    "message": "Инстанс недоступен. Проверьте адрес и подключение."
+  },
+  "err_api_version_missing": {
+    "message": "Версия API Lemmy не определена."
+  },
+  "err_invalid_json": {
+    "message": "Неверный ответ JSON."
+  },
+  "err_api_not_found": {
+    "message": "API Lemmy не найден. $1"
+  },
+  "err_permission_denied": {
+    "message": "Отказано в доступе к $1."
+  },
+  "banner_conn_verified_title": {
+    "message": "Соединение подтверждено"
+  },
+  "banner_conn_verified_msg": {
+    "message": "API Lemmy $1 ответил."
+  },
+  "banner_conn_ready_msg": {
+    "message": "API Lemmy $1 доступен."
+  },
+  "banner_verification_required": {
+    "message": "Требуется проверка"
+  },
+  "banner_probe_failed": {
+    "message": "Проверка не удалась"
+  },
+  "err_credentials_required": {
+    "message": "Требуются имя пользователя и пароль."
+  },
+  "err_captcha_required": {
+    "message": "Введите ответ CAPTCHA."
+  },
+  "err_captcha_requested": {
+    "message": "Инстанс требует CAPTCHA."
+  },
+  "err_token_missing": {
+    "message": "Не удалось получить токен сессии."
+  },
+  "err_captcha_fetch_failed": {
+    "message": "Не удалось загрузить изображение CAPTCHA."
+  },
+  "banner_logged_in_title": {
+    "message": "Вход выполнен"
+  },
+  "toast_logged_in": {
+    "message": "Вход выполнен."
+  },
+  "banner_login_failed": {
+    "message": "Ошибка входа"
+  },
+  "banner_logged_out_title": {
+    "message": "Выход выполнен"
+  },
+  "banner_logged_out_msg": {
+    "message": "Токен сессии удалён."
+  },
+  "banner_session_expired_title": {
+    "message": "Сессия истекла"
+  },
+  "banner_session_expired_msg": {
+    "message": "Пожалуйста, войдите снова."
+  },
+  "int_title": {
+    "message": "Интеграции"
+  },
+  "int_toggle_title": {
+    "message": "Включить интеграции Meshranium"
+  },
+  "int_toggle_aria": {
+    "message": "Включить интеграции"
+  },
+  "int_sw_export_report": {
+    "message": "Создать отчёт модерации"
+  },
+  "int_sw_documentize": {
+    "message": "Создать документ"
+  },
+  "int_sw_send_details": {
+    "message": "Отправить детали"
+  },
+  "int_sw_summarize_llm": {
+    "message": "Резюмировать (LLM)"
+  },
+  "int_ss_import_log": {
+    "message": "Импортировать журнал модерации"
+  },
+  "int_ss_import_table": {
+    "message": "Импортировать как таблицу"
+  },
+  "int_send": {
+    "message": "Отправить"
+  },
+  "int_send_mobile": {
+    "message": "Отправить (Мобильный)"
+  },
+  "int_setup_title": {
+    "message": "Настройка"
+  },
+  "int_setup_desktop": {
+    "message": "Компьютер"
+  },
+  "int_setup_desktop_1": {
+    "message": "Установите Meshranium Connect на этот компьютер."
+  },
+  "int_setup_desktop_2": {
+    "message": "Запустите и оставьте в системном трее."
+  },
+  "int_setup_desktop_3": {
+    "message": "Расширение подключится автоматически."
+  },
+  "int_setup_mobile": {
+    "message": "Мобильный"
+  },
+  "int_setup_mobile_1": {
+    "message": "Установите Meshranium Mobile на телефон."
+  },
+  "int_setup_mobile_2": {
+    "message": "Выполните сопряжение через Meshranium Connect."
+  },
+  "int_err_no_permission": {
+    "message": "Разрешение Meshranium не предоставлено."
+  },
+  "int_err_payload_large": {
+    "message": "Слишком большой объём данных для передачи."
+  },
+  "int_err_connect_failed": {
+    "message": "Не удалось подключиться к Meshranium."
+  },
+  "int_status_title": {
+    "message": "Статус Meshranium"
+  },
+  "int_status_mobile_ready": {
+    "message": "Мобильная передача готова."
+  },
+  "int_status_connected": {
+    "message": "Meshranium Connect подключён."
+  },
+  "int_err_enable_first": {
+    "message": "Сначала включите переключатель Интеграций."
+  },
+  "int_err_no_items": {
+    "message": "Нет записей модлога или истории для экспорта."
+  },
+  "int_mobile_started": {
+    "message": "Мобильная передача в $1 запущена."
+  },
+  "int_err_transfer_failed": {
+    "message": "Ошибка передачи."
+  },
+  "int_exported_to": {
+    "message": "Экспортировано в $1."
+  },
+  "int_toast_native_denied": {
+    "message": "Разрешение Native Messaging не предоставлено."
+  },
+  "settings_show_media_label": {
+    "message": "Показывать предпросмотр медиа в очереди"
+  },
+  "modal_close": {
+    "message": "Закрыть"
+  },
+  "media_open_preview": {
+    "message": "Открыть предпросмотр"
+  },
+  "label_comments_count": {
+    "message": "Комментариев: $1"
+  },
+  "modlog_target_user": {
+    "message": "Целевой пользователь"
+  },
+  "modlog_reason": {
+    "message": "Причина"
+  },
+  "modlog_state_removed": {
+    "message": "Удалено"
+  },
+  "modlog_state_restored": {
+    "message": "Восстановлено"
+  },
+  "modlog_state_unlocked": {
+    "message": "Открыто"
+  },
+  "modlog_state_banned": {
+    "message": "Забанен"
+  },
+  "modlog_state_unbanned": {
+    "message": "Разбанен"
+  },
+  "modlog_expires": {
+    "message": "Истекает"
+  },
+  "int_err_app_not_running": {
+    "message": "Целевое приложение не запущено. Запустите его и повторите попытку."
+  },
+  "int_err_host_missing": {
+    "message": "Meshranium Connect не запущен."
+  },
+  "int_err_timeout": {
+    "message": "Время ожидания соединения истекло. Повторите попытку."
+  }
+}

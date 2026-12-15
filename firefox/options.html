@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title data-i18n="extensionName">LocalModeration for Lemmy</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>
+        <img
+          src="images/icon48.png"
+          alt="LocalModeration Logo"
+          draggable="false"
+        />
+        <span class="brand-text">
+          <a
+            class="brand-author"
+            href="https://github.com/berkaygediz"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Berkay Gediz</a
+          >
+          <span class="brand-name" id="brandHome" role="button" tabindex="0"
+            >LocalModeration for Lemmy</span
+          >
+        </span>
+      </h1>
+      <div class="account-wrap">
+        <button
+          id="accountMenuBtn"
+          class="account-pill"
+          type="button"
+          aria-expanded="false"
+          aria-haspopup="menu"
+        >
+          <span id="accountDot" class="status-dot status-dot-idle"></span>
+          <span id="accountBtnLabel" data-i18n="account_login">Log in</span>
+          <span class="account-caret" aria-hidden="true">▾</span>
+        </button>
+        <div id="accountDropdown" class="account-menu" role="menu" hidden>
+          <div
+            id="accountMenuMeta"
+            class="account-menu-meta"
+            data-i18n="account_session_closed"
+          >
+            Signed out
+          </div>
+          <button
+            id="accountGoInstance"
+            class="secondary-button small-button"
+            type="button"
+            data-i18n="account_settings"
+          >
+            Settings
+          </button>
+          <button
+            id="logoutButton"
+            class="danger-button small-button"
+            type="button"
+            data-i18n="account_logout"
+            hidden
+          >
+            Log out
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="nav-shell">
+      <nav
+        class="quick-nav"
+        aria-label="Workspace"
+        data-i18n-aria="nav_workspace_aria"
+      >
+        <button data-view="queue" class="active">
+          <span data-i18n="nav_queue">Queue</span>
+          <span id="navReportCount" class="count-badge">0</span>
+        </button>
+        <button data-view="rules">
+          <span data-i18n="nav_rules">Rulesets</span>
+          <span id="navRuleCount" class="count-badge">0</span>
+        </button>
+        <button data-view="history" data-i18n="nav_history">History</button>
+        <button data-view="settings" data-i18n="nav_settings">Settings</button>
+      </nav>
+    </div>
+
+    <main class="container">
+      <section id="view-queue" class="view-panel">
+        <div class="queue-layout">
+          <div class="queue-main">
+            <div class="queue-top">
+              <div
+                class="queue-subtabs"
+                role="tablist"
+                aria-label="Queue tabs"
+                data-i18n-aria="queue_tabs_aria"
+              >
+                <button data-qtab="all" class="active" data-i18n="qtab_all">
+                  All
+                </button>
+                <button data-qtab="reports" data-i18n="qtab_reports">
+                  Reports
+                </button>
+                <button data-qtab="matches" data-i18n="qtab_matches">
+                  Rule Matches
+                </button>
+                <button data-qtab="content" data-i18n="qtab_content">
+                  Content
+                </button>
+                <button data-qtab="modlog" data-i18n="qtab_modlog">
+                  Modlog
+                </button>
+              </div>
+              <div class="queue-filters">
+                <select
+                  id="queueCommunity"
+                  aria-label="Community filter"
+                  data-i18n-aria="queue_community_aria"
+                  hidden
+                ></select>
+                <select
+                  id="queueKind"
+                  aria-label="Content type"
+                  data-i18n-aria="queue_kind_aria"
+                >
+                  <option value="both" data-i18n="queue_kind_both">All</option>
+                  <option value="posts" data-i18n="queue_kind_posts">
+                    Posts
+                  </option>
+                  <option value="comments" data-i18n="queue_kind_comments">
+                    Comments
+                  </option>
+                </select>
+                <select
+                  id="queueSort"
+                  aria-label="Sort"
+                  data-i18n-aria="queue_sort_aria"
+                  hidden
+                >
+                  <option value="New" data-i18n="queue_sort_new">Newest</option>
+                  <option value="Hot" data-i18n="queue_sort_hot">Hot</option>
+                  <option value="Active" data-i18n="queue_sort_active">
+                    Active
+                  </option>
+                </select>
+                <select
+                  id="queueModlogAction"
+                  aria-label="Modlog action"
+                  data-i18n-aria="queue_modlog_action_aria"
+                  hidden
+                >
+                  <option value="" data-i18n="queue_modlog_all">
+                    All actions
+                  </option>
+                  <option
+                    value="mod_remove_post"
+                    data-i18n="queue_modlog_remove_post"
+                  >
+                    Post removal
+                  </option>
+                  <option
+                    value="mod_remove_comment"
+                    data-i18n="queue_modlog_remove_comment"
+                  >
+                    Comment removal
+                  </option>
+                  <option
+                    value="mod_lock_post"
+                    data-i18n="queue_modlog_lock_post"
+                  >
+                    Post lock
+                  </option>
+                  <option
+                    value="mod_ban_from_community"
+                    data-i18n="queue_modlog_ban_community"
+                  >
+                    Community ban
+                  </option>
+                </select>
+                <select
+                  id="queuePageSize"
+                  aria-label="Page size"
+                  data-i18n-aria="queue_page_size_aria"
+                >
+                  <option value="25">25</option>
+                  <option value="50">50</option>
+                </select>
+                <button
+                  id="queueRefreshBtn"
+                  class="secondary-button icon-refresh"
+                  title="Refresh"
+                  data-i18n-title="queue_refresh_title"
+                >
+                  ↻
+                </button>
+              </div>
+            </div>
+
+            <div id="queueStatus" class="inline-status" hidden></div>
+            <div id="queueList" class="queue-list"></div>
+
+            <div class="pagination" id="queuePagination" hidden>
+              <button
+                id="queuePrev"
+                class="secondary-button"
+                data-i18n="pagination_prev"
+              >
+                Previous
+              </button>
+              <span id="queuePageLabel">Page 1</span>
+              <button
+                id="queueNext"
+                class="secondary-button"
+                data-i18n="pagination_next"
+              >
+                Next
+              </button>
+            </div>
+          </div>
+
+          <aside class="queue-sidebar">
+            <div class="side-card">
+              <div class="section-header">
+                <h3>
+                  <span data-i18n="sidebar_communities">Communities</span>
+                  <span id="communityCount" class="count-badge">0</span>
+                </h3>
+                <button
+                  id="refreshCommunitiesButton"
+                  class="secondary-button small-button"
+                  title="Refresh communities"
+                  data-i18n-title="sidebar_refresh_communities_title"
+                >
+                  ↻
+                </button>
+              </div>
+              <div id="sidebarCommunities" class="side-list"></div>
+            </div>
+
+            <div class="side-card">
+              <h3 data-i18n="sidebar_summary">Summary</h3>
+              <div class="side-stat-row">
+                <span data-i18n="sidebar_open_reports">Open reports</span
+                ><strong id="statOpenReports">0</strong>
+              </div>
+              <div class="side-stat-row">
+                <span data-i18n="sidebar_actions_7d">Actions (7d)</span
+                ><strong id="statActions7d">0</strong>
+              </div>
+              <div class="side-stat-row">
+                <span data-i18n="sidebar_active_ruleset">Active ruleset</span
+                ><strong id="activeRulesetName" data-i18n="sidebar_none"
+                  >None</strong
+                >
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="view-rules" class="view-panel" hidden>
+        <div class="section">
+          <div class="section-header">
+            <h2 data-i18n="rules_title">Rulesets</h2>
+            <div class="btn-group">
+              <button
+                id="importRulesButton"
+                class="secondary-button small-button"
+                data-i18n="rules_import"
+              >
+                Import
+              </button>
+              <button
+                id="exportRulesButton"
+                class="secondary-button small-button"
+                data-i18n="rules_export"
+              >
+                Export
+              </button>
+              <input
+                id="rulesFile"
+                type="file"
+                accept="application/json,.json"
+                hidden
+              />
+            </div>
+          </div>
+
+          <div class="sub-list">
+            <div class="form-grid rules-form">
+              <label
+                ><span data-i18n="rules_name_label">Set name</span
+                ><input
+                  id="rulesetName"
+                  type="text"
+                  placeholder="e.g. Spam filter"
+                  data-i18n-placeholder="rules_name_placeholder"
+              /></label>
+              <label
+                ><span data-i18n="rules_scope_label">Scope</span
+                ><select id="rulesetScope">
+                  <option value="global" data-i18n="rules_scope_global">
+                    All instances
+                  </option>
+                  <option value="instance" data-i18n="rules_scope_instance">
+                    Active instance
+                  </option>
+                </select></label
+              >
+              <label
+                ><span data-i18n="rules_status_label">Status</span
+                ><select id="rulesetEnabled">
+                  <option value="true" data-i18n="rules_status_enabled">
+                    Enabled
+                  </option>
+                  <option value="false" data-i18n="rules_status_disabled">
+                    Disabled
+                  </option>
+                </select></label
+              >
+              <label class="wide-field"
+                ><span
+                  ><span data-i18n="rules_terms_label">Terms</span>
+                  <span class="muted" data-i18n="rules_terms_hint">
+                    | One term per line</span
+                  ></span
+                ><textarea
+                  id="rulesetTerms"
+                  rows="3"
+                  spellcheck="false"
+                  placeholder="spam&#10;unwanted link"
+                  data-i18n-placeholder="rules_terms_placeholder"
+                ></textarea>
+              </label>
+            </div>
+            <input id="rulesetId" type="hidden" />
+            <div class="btn-group">
+              <button id="saveRulesetButton" data-i18n="rules_save">
+                Save
+              </button>
+              <button
+                id="newRulesetButton"
+                class="secondary-button"
+                data-i18n="rules_clear"
+              >
+                Clear
+              </button>
+            </div>
+          </div>
+
+          <div class="sub-list">
+            <div class="section-header">
+              <h3 data-i18n="rules_saved_sets">Saved sets</h3>
+              <span id="rulesetSummary" class="muted"></span>
+            </div>
+            <div id="rulesetList" class="item-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-history" class="view-panel" hidden>
+        <div class="section">
+          <div class="section-header">
+            <h2>
+              <span data-i18n="history_title">Action History</span>
+              <span id="historyCount" class="count-badge">0</span>
+            </h2>
+            <button
+              id="exportHistoryButton"
+              class="secondary-button small-button"
+              data-i18n="history_export"
+            >
+              Export
+            </button>
+          </div>
+          <div class="toolbar">
+            <label
+              ><span data-i18n="history_period_label">Period</span
+              ><select id="historyPeriod">
+                <option value="7" data-i18n="history_period_7">
+                  Last 7 days
+                </option>
+                <option value="15" data-i18n="history_period_15">
+                  Last 15 days
+                </option>
+                <option value="30" selected data-i18n="history_period_30">
+                  Last 30 days
+                </option>
+                <option value="90" data-i18n="history_period_90">
+                  Last 90 days
+                </option>
+                <option value="365" data-i18n="history_period_365">
+                  Last 365 days
+                </option>
+                <option value="all" data-i18n="history_period_all">All</option>
+              </select></label
+            >
+            <label
+              ><span data-i18n="history_page_size_label">Page size</span
+              ><select id="historyPageSize">
+                <option value="30" selected>30</option>
+                <option value="40">40</option>
+              </select></label
+            >
+          </div>
+          <div id="historyList" class="item-list"></div>
+          <div class="pagination">
+            <button
+              id="historyPrev"
+              class="secondary-button"
+              data-i18n="pagination_prev"
+            >
+              Previous</button
+            ><span id="historyPageLabel">Page 1</span
+            ><button
+              id="historyNext"
+              class="secondary-button"
+              data-i18n="pagination_next"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-settings" class="view-panel" hidden>
+        <div class="section" id="page-instance">
+          <div class="section-header">
+            <h2 data-i18n="settings_instance_login_title">
+              Instance &amp; Login
+            </h2>
+          </div>
+          <div class="form-grid login-form">
+            <label class="wide-field">
+              <span data-i18n="settings_instance_label">Instance</span>
+              <div class="instance-row">
+                <select
+                  id="instancePreset"
+                  aria-label="Preset instance"
+                  data-i18n-aria="settings_instance_preset_aria"
+                ></select>
+                <input
+                  id="instanceUrl"
+                  type="url"
+                  autocomplete="url"
+                  placeholder="https://lemmy.world"
+                />
+              </div>
+              <div class="custom-instance-bar">
+                <span class="muted" data-i18n="settings_custom_instance_hint"
+                  >Enter any Lemmy instance URL (https:// or http://). Access is
+                  requested only when you check or log in.</span
+                >
+                <div class="custom-instance-actions">
+                  <button
+                    id="saveCustomInstanceBtn"
+                    type="button"
+                    class="secondary-button small-button"
+                    data-i18n="settings_save_custom_btn"
+                    hidden
+                  >
+                    Save to list
+                  </button>
+                  <button
+                    id="removeCustomInstanceBtn"
+                    type="button"
+                    class="danger-button small-button"
+                    data-i18n="settings_remove_custom_btn"
+                    hidden
+                  >
+                    Remove
+                  </button>
+                </div>
+              </div>
+            </label>
+            <label
+              ><span data-i18n="settings_username_label">Username / email</span
+              ><input id="loginName" type="text" autocomplete="username"
+            /></label>
+            <label
+              ><span data-i18n="settings_password_label">Password</span
+              ><input
+                id="loginPassword"
+                type="password"
+                autocomplete="current-password"
+            /></label>
+            <label class="wide-field"
+              ><span data-i18n="settings_totp_label">Two-factor code</span
+              ><input
+                id="loginTotp"
+                inputmode="numeric"
+                autocomplete="one-time-code"
+                placeholder="Optional"
+                data-i18n-placeholder="settings_totp_placeholder"
+            /></label>
+            <div id="lemmyCaptchaPanel" class="wide-field captcha-panel" hidden>
+              <b data-i18n="settings_captcha_title">Lemmy CAPTCHA</b>
+              <img id="lemmyCaptchaImage" alt="Lemmy CAPTCHA" />
+              <div class="sub-input-row">
+                <input
+                  id="captchaAnswer"
+                  autocomplete="off"
+                  placeholder="Answer from image"
+                  data-i18n-placeholder="settings_captcha_placeholder"
+                />
+                <button
+                  id="refreshCaptchaButton"
+                  type="button"
+                  class="secondary-button"
+                  data-i18n="settings_refresh"
+                >
+                  Refresh
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            id="loginStatus"
+            class="inline-status"
+            role="status"
+            aria-live="polite"
+            hidden
+          ></div>
+          <div class="btn-group">
+            <button id="loginButton" data-i18n="settings_login_btn">
+              Log in
+            </button>
+            <button
+              id="probeInstanceButton"
+              class="secondary-button"
+              data-i18n="settings_probe_btn"
+            >
+              Check
+            </button>
+            <button
+              id="openInstanceButton"
+              class="text-link"
+              data-i18n="settings_open_tab"
+            >
+              Open in tab
+            </button>
+          </div>
+          <div class="setting-row">
+            <span class="setting-row-label" data-i18n="settings_autoload_label"
+              >Auto-load queue on open</span
+            >
+            <label class="switch">
+              <input type="checkbox" id="autoLoadOnOpenToggle" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="setting-row">
+            <span
+              class="setting-row-label"
+              data-i18n="settings_show_media_label"
+              >Show media previews in queue</span
+            >
+            <label class="switch">
+              <input type="checkbox" id="showMediaToggle" />
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="section" id="page-integrations">
+          <div class="section-header">
+            <h2 data-i18n="int_title">Integrations</h2>
+            <label
+              class="switch"
+              title="Enable Meshranium integrations"
+              data-i18n-title="int_toggle_title"
+            >
+              <input
+                type="checkbox"
+                id="enableIntegrationsToggle"
+                aria-label="Enable integrations"
+                data-i18n-aria="int_toggle_aria"
+              />
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div id="integrationsContent" class="section-content-disabled">
+            <div class="int-group">
+              <div
+                id="meshraniumGroupToggle"
+                class="int-group-header"
+                role="button"
+                tabindex="0"
+                aria-expanded="false"
+              >
+                <div>
+                  <div class="int-group-title">
+                    <span>Meshranium</span>
+                    <span
+                      id="meshraniumStatusDot"
+                      class="meshranium-status-dot"
+                    ></span>
+                  </div>
+                </div>
+                <svg
+                  class="int-group-arrow"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"
+                  />
+                </svg>
+              </div>
+              <div id="meshraniumDetails" class="int-group-content">
+                <div class="int-grid">
+                  <div class="int-item">
+                    <div class="int-item-head">
+                      <div class="int-logo" style="background: #3f5ebd">SW</div>
+                      <div class="int-info">
+                        <div class="int-title">SolidWriting</div>
+                      </div>
+                    </div>
+                    <select id="swActionSelect" class="int-action-select">
+                      <option
+                        value="export_moderation_report"
+                        selected
+                        data-i18n="int_sw_export_report"
+                      >
+                        Create Moderation Report
+                      </option>
+                      <option
+                        value="documentize"
+                        data-i18n="int_sw_documentize"
+                      >
+                        Create Document
+                      </option>
+                      <option
+                        value="send_details"
+                        data-i18n="int_sw_send_details"
+                      >
+                        Send Details
+                      </option>
+                      <option
+                        value="summarize_llm"
+                        data-i18n="int_sw_summarize_llm"
+                      >
+                        Summarize (LLM)
+                      </option>
+                    </select>
+                    <div class="int-actions-row">
+                      <button
+                        id="swSendHistoryButton"
+                        class="int-btn int-btn-desktop integration-action"
+                        data-app="SolidWriting"
+                        data-i18n="int_send"
+                        disabled
+                      >
+                        Send
+                      </button>
+                    </div>
+                    <div class="int-actions-row int-actions-mobile">
+                      <button
+                        id="swSendMobileButton"
+                        class="int-btn int-btn-secondary int-btn-mobile integration-action"
+                        data-app="SolidWriting"
+                        data-i18n="int_send_mobile"
+                        disabled
+                      >
+                        Send (Mobile)
+                      </button>
+                    </div>
+                    <div id="swResult" class="int-result"></div>
+                  </div>
+
+                  <div class="int-item">
+                    <div class="int-item-head">
+                      <div class="int-logo" style="background: #419c62">SS</div>
+                      <div class="int-info">
+                        <div class="int-title">SolidSheets</div>
+                      </div>
+                    </div>
+                    <select id="ssActionSelect" class="int-action-select">
+                      <option
+                        value="import_moderation_log"
+                        selected
+                        data-i18n="int_ss_import_log"
+                      >
+                        Import Moderation Log
+                      </option>
+                      <option
+                        value="import_table"
+                        data-i18n="int_ss_import_table"
+                      >
+                        Import as Table
+                      </option>
+                    </select>
+                    <div class="int-actions-row">
+                      <button
+                        id="ssSendHistoryButton"
+                        class="int-btn int-btn-desktop integration-action"
+                        data-app="SolidSheets"
+                        data-i18n="int_send"
+                        disabled
+                      >
+                        Send
+                      </button>
+                    </div>
+                    <div class="int-actions-row int-actions-mobile">
+                      <button
+                        id="ssSendMobileButton"
+                        class="int-btn int-btn-secondary int-btn-mobile integration-action"
+                        data-app="SolidSheets"
+                        data-i18n="int_send_mobile"
+                        disabled
+                      >
+                        Send (Mobile)
+                      </button>
+                    </div>
+                    <div id="ssResult" class="int-result"></div>
+                  </div>
+                </div>
+
+                <div class="int-status-line" id="meshraniumStatusText"></div>
+
+                <div class="int-config-box">
+                  <div class="int-config-title" data-i18n="int_setup_title">
+                    Setup
+                  </div>
+                  <div class="int-config-section">
+                    <strong data-i18n="int_setup_desktop">Desktop</strong>
+                    <ul>
+                      <li data-i18n="int_setup_desktop_1">
+                        Install Meshranium Connect on this computer.
+                      </li>
+                      <li data-i18n="int_setup_desktop_2">
+                        Launch it and leave it running in the system tray.
+                      </li>
+                      <li data-i18n="int_setup_desktop_3">
+                        This extension connects to it automatically.
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="int-config-section">
+                    <strong data-i18n="int_setup_mobile">Mobile</strong>
+                    <ul>
+                      <li data-i18n="int_setup_mobile_1">
+                        Install Meshranium Mobile on your phone.
+                      </li>
+                      <li data-i18n="int_setup_mobile_2">
+                        Pair once via Meshranium Connect.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="eco-showcase" id="ecosystemShowcase">
+          <div class="eco-headline">
+            <a
+              href="https://github.com/berkaygediz"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><b>Berkay Gediz</b></a
+            >'s Ecosystem
+          </div>
+          <div class="eco-scroller">
+            <a
+              class="eco-card"
+              style="border-color: #40e0d0"
+              href="https://github.com/berkaygediz/meshranium-connect"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="eco-title">Meshranium Connect</span
+              ><span class="eco-desc"
+                >A local, encrypted bridge that keeps browser extensions,
+                desktop apps and mobile devices connected.</span
+              ></a
+            >
+            <a
+              class="eco-card"
+              style="border-color: #3f5ebd"
+              href="https://github.com/berkaygediz/SolidWriting"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="eco-title">SolidWriting</span
+              ><span class="eco-desc"
+                >A word processor for desktop, mobile and web with DOC, DOCX and
+                ODT support, handling 500,000+ page documents.</span
+              ></a
+            >
+            <a
+              class="eco-card"
+              style="border-color: #419c62"
+              href="https://github.com/berkaygediz/SolidSheets"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="eco-title">SolidSheets</span
+              ><span class="eco-desc"
+                >A spreadsheet app for CSV, SSFS and XLSX files, with formulas,
+                charts and statistics.</span
+              ></a
+            >
+            <a
+              class="eco-card"
+              style="border-color: #9e9e24"
+              href="https://github.com/berkaygediz/PASPAS"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="eco-title">PASPAS</span
+              ><span class="eco-desc"
+                >Cleans temporary files and registry leftovers, uninstalls
+                programs and tweaks Windows.</span
+              ></a
+            >
+            <a
+              class="eco-card"
+              style="border-color: #00707f"
+              href="https://github.com/berkaygediz/LiveReleaseGet"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="eco-title">LiveReleaseGet</span
+              ><span class="eco-desc"
+                >Downloads the latest release of a project from GitHub, Codeberg
+                or Gitea.</span
+              ></a
+            >
+            <a
+              class="eco-card"
+              style="border-color: #1a7e4c"
+              href="https://github.com/berkaygediz/uKick"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="eco-title">uKick</span
+              ><span class="eco-desc"
+                >All-in-one Kick extension to block channels, categories, tags &
+                chat. Sync remote lists. Boost volume, set quality, danmaku &
+                themes.</span
+              ></a
+            >
+            <a
+              class="eco-card"
+              style="border-color: #d4a90a"
+              href="https://github.com/berkaygediz/uSozluk"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="eco-title">uSozluk</span
+              ><span class="eco-desc"
+                >All-in-one Ekşi Sözlük extension to block users, topics and
+                entries. Auto-expand content, show linked images, advanced UI
+                settings.</span
+              ></a
+            >
+            <a
+              class="eco-card"
+              style="border-color: #5d6d7e"
+              href="https://github.com/berkaygediz/OBLOGARD"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="eco-title">OBLOGARD</span
+              ><span class="eco-desc"
+                >A social article network with communities, comments, moderation
+                and a privacy system.</span
+              ></a
+            >
+            <a
+              class="eco-card"
+              style="border-color: #666666"
+              href="https://github.com/berkaygediz/universal-blocklist"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="eco-title">Universal Blocklist</span
+              ><span class="eco-desc"
+                >Ready-to-import blocklists for search, YouTube, Kick, Twitch,
+                Reddit and Ekşi Sözlük.</span
+              ></a
+            >
+            <a
+              class="eco-card"
+              style="border-color: #cccccc"
+              href="https://github.com/berkaygediz/LocalModerationMatrix"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="eco-title">LocalModerationMatrix</span
+              ><span class="eco-desc"
+                >A moderation toolkit for bulk message, media and sticker
+                cleanup in Matrix rooms.</span
+              ></a
+            >
+            <a
+              class="eco-card"
+              style="border-color: #e8b876"
+              href="https://github.com/berkaygediz/LocalModerationLemmy"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="eco-title">LocalModerationLemmy</span
+              ><span class="eco-desc"
+                >A local-first Lemmy workspace with a report queue, keyword
+                rules and modlog history.</span
+              ></a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div
+      id="mediaModal"
+      class="media-modal"
+      role="dialog"
+      aria-modal="true"
+      hidden
+    >
+      <div class="media-modal-backdrop" id="mediaModalBackdrop"></div>
+      <div class="media-modal-dialog">
+        <div class="media-modal-bar">
+          <a
+            id="mediaModalOpenLink"
+            class="secondary-button small-button"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="action_open"
+            >Open</a
+          >
+          <button
+            id="mediaModalClose"
+            type="button"
+            class="secondary-button small-button"
+            data-i18n="modal_close"
+          >
+            Close
+          </button>
+        </div>
+        <div id="mediaModalBody" class="media-modal-body"></div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <script src="modules/core/i18n.js"></script>
+    <script src="modules/core/lemmyUtils.js"></script>
+    <script src="modules/integrations/meshraniumStatus.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

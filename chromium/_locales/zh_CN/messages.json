@@ -1,0 +1,764 @@
+{
+  "extensionName": {
+    "message": "LocalModeration for Lemmy"
+  },
+  "extensionDescription": {
+    "message": "面向 Lemmy 版主的本地审核工作区、持久关键词规则集与 Meshranium 集成。"
+  },
+  "popup_lemmy_session": {
+    "message": "Lemmy 会话"
+  },
+  "popup_instance": {
+    "message": "实例"
+  },
+  "popup_account": {
+    "message": "账号"
+  },
+  "popup_managed_communities": {
+    "message": "管理的社区"
+  },
+  "popup_open_panel": {
+    "message": "版主面板"
+  },
+  "status_not_logged_in": {
+    "message": "未登录"
+  },
+  "status_verification_pending": {
+    "message": "等待验证"
+  },
+  "status_session_open": {
+    "message": "已登录"
+  },
+  "status_unreadable": {
+    "message": "无法读取状态"
+  },
+  "mesh_status_checking": {
+    "message": "检查中"
+  },
+  "mesh_status_mobile": {
+    "message": "移动端 (深层链接)"
+  },
+  "mesh_status_off": {
+    "message": "关闭"
+  },
+  "mesh_status_no_permission": {
+    "message": "无权限"
+  },
+  "mesh_status_connected": {
+    "message": "已连接"
+  },
+  "mesh_status_host_open": {
+    "message": "主机已打开"
+  },
+  "account_login": {
+    "message": "登录"
+  },
+  "account_session_closed": {
+    "message": "未登录"
+  },
+  "account_session_active": {
+    "message": "会话"
+  },
+  "account_settings": {
+    "message": "设置"
+  },
+  "account_logout": {
+    "message": "退出登录"
+  },
+  "nav_workspace_aria": {
+    "message": "工作区"
+  },
+  "nav_queue": {
+    "message": "队列"
+  },
+  "nav_rules": {
+    "message": "规则集"
+  },
+  "nav_history": {
+    "message": "历史"
+  },
+  "nav_settings": {
+    "message": "设置"
+  },
+  "queue_tabs_aria": {
+    "message": "队列标签"
+  },
+  "qtab_all": {
+    "message": "全部"
+  },
+  "qtab_reports": {
+    "message": "举报"
+  },
+  "qtab_matches": {
+    "message": "规则匹配"
+  },
+  "qtab_content": {
+    "message": "内容"
+  },
+  "qtab_modlog": {
+    "message": "版主日志"
+  },
+  "queue_community_aria": {
+    "message": "社区筛选"
+  },
+  "queue_all_communities": {
+    "message": "所有管理的社区"
+  },
+  "queue_kind_aria": {
+    "message": "内容类型"
+  },
+  "queue_kind_both": {
+    "message": "全部"
+  },
+  "queue_kind_posts": {
+    "message": "帖子"
+  },
+  "queue_kind_comments": {
+    "message": "评论"
+  },
+  "queue_sort_aria": {
+    "message": "排序"
+  },
+  "queue_sort_new": {
+    "message": "最新"
+  },
+  "queue_sort_hot": {
+    "message": "热门"
+  },
+  "queue_sort_active": {
+    "message": "活跃"
+  },
+  "queue_modlog_action_aria": {
+    "message": "版主日志操作"
+  },
+  "queue_modlog_all": {
+    "message": "所有操作"
+  },
+  "queue_modlog_remove_post": {
+    "message": "删除帖子"
+  },
+  "queue_modlog_remove_comment": {
+    "message": "删除评论"
+  },
+  "queue_modlog_lock_post": {
+    "message": "锁定帖子"
+  },
+  "queue_modlog_ban_community": {
+    "message": "社区封禁"
+  },
+  "queue_page_size_aria": {
+    "message": "每页数量"
+  },
+  "queue_refresh_title": {
+    "message": "刷新"
+  },
+  "pagination_prev": {
+    "message": "上一页"
+  },
+  "pagination_next": {
+    "message": "下一页"
+  },
+  "pagination_page": {
+    "message": "第 $1 页"
+  },
+  "pagination_range_page": {
+    "message": "$1–$2  |  第 $3 页"
+  },
+  "pagination_page_of": {
+    "message": "第 $1 / $2 页"
+  },
+  "sidebar_communities": {
+    "message": "社区"
+  },
+  "sidebar_refresh_communities_title": {
+    "message": "刷新社区"
+  },
+  "sidebar_summary": {
+    "message": "摘要"
+  },
+  "sidebar_open_reports": {
+    "message": "待处理举报"
+  },
+  "sidebar_actions_7d": {
+    "message": "近7天操作"
+  },
+  "sidebar_active_ruleset": {
+    "message": "当前规则集"
+  },
+  "sidebar_none": {
+    "message": "无"
+  },
+  "sidebar_login_hint": {
+    "message": "请在设置中登录。"
+  },
+  "queue_empty_autoload_title": {
+    "message": "自动加载已关闭"
+  },
+  "queue_empty_autoload_desc": {
+    "message": "点击按钮获取数据。"
+  },
+  "queue_load_btn": {
+    "message": "加载队列"
+  },
+  "queue_empty_signed_out_desc": {
+    "message": "请在设置标签页使用 Lemmy 账号登录。"
+  },
+  "queue_empty_clean_title": {
+    "message": "队列已清空"
+  },
+  "queue_empty_clean_all_desc": {
+    "message": "没有待处理的举报或规则匹配。"
+  },
+  "queue_empty_clean_reports_desc": {
+    "message": "没有待处理的举报。"
+  },
+  "queue_empty_no_terms_title": {
+    "message": "无启用词条"
+  },
+  "queue_empty_no_terms_desc": {
+    "message": "请在规则集标签页添加扫描词条。"
+  },
+  "queue_empty_no_matches_title": {
+    "message": "无匹配"
+  },
+  "queue_empty_no_matches_desc": {
+    "message": "当前页没有匹配激活规则集的内容。"
+  },
+  "queue_empty_no_content_title": {
+    "message": "未找到内容"
+  },
+  "queue_empty_no_content_desc": {
+    "message": "没有符合所选条件的项目。"
+  },
+  "queue_empty_no_communities_title": {
+    "message": "无社区"
+  },
+  "queue_empty_no_communities_desc": {
+    "message": "未找到管理的社区。"
+  },
+  "queue_empty_no_records_title": {
+    "message": "无记录"
+  },
+  "queue_empty_no_records_desc": {
+    "message": "管理的社区中没有符合这些筛选条件的记录。"
+  },
+  "queue_err_load": {
+    "message": "无法加载队列"
+  },
+  "queue_err_reports": {
+    "message": "无法加载举报"
+  },
+  "queue_err_scan": {
+    "message": "扫描失败"
+  },
+  "queue_err_content": {
+    "message": "无法加载内容"
+  },
+  "queue_err_modlog": {
+    "message": "无法加载版主日志"
+  },
+  "action_approve": {
+    "message": "批准"
+  },
+  "action_remove": {
+    "message": "移除"
+  },
+  "action_lock": {
+    "message": "锁定"
+  },
+  "action_unlock": {
+    "message": "解锁"
+  },
+  "action_copy_link": {
+    "message": "复制链接"
+  },
+  "action_open": {
+    "message": "打开"
+  },
+  "label_reporter": {
+    "message": "举报者 @$1: $2"
+  },
+  "label_match": {
+    "message": "匹配: $1"
+  },
+  "label_locked": {
+    "message": "已锁定"
+  },
+  "label_post": {
+    "message": "帖子"
+  },
+  "label_comment": {
+    "message": "评论"
+  },
+  "label_user": {
+    "message": "用户"
+  },
+  "label_moderator": {
+    "message": "版主"
+  },
+  "toast_link_copied": {
+    "message": "链接已复制。"
+  },
+  "toast_link_copy_failed": {
+    "message": "无法复制链接。"
+  },
+  "toast_report_resolved": {
+    "message": "举报已批准。"
+  },
+  "history_report_resolved": {
+    "message": "举报已批准"
+  },
+  "history_report_reopened": {
+    "message": "举报已重新打开"
+  },
+  "toast_missing_content_id": {
+    "message": "未找到内容 ID。"
+  },
+  "prompt_reason": {
+    "message": "原因（可选）："
+  },
+  "confirm_lock_toggle": {
+    "message": "切换锁定状态？"
+  },
+  "confirm_remove_content": {
+    "message": "移除此内容？"
+  },
+  "toast_action_applied": {
+    "message": "操作已应用。"
+  },
+  "history_post_unlocked": {
+    "message": "已解锁帖子"
+  },
+  "history_post_locked": {
+    "message": "已锁定帖子"
+  },
+  "history_post_removed": {
+    "message": "已移除帖子"
+  },
+  "history_comment_removed": {
+    "message": "已移除评论"
+  },
+  "toast_login_first": {
+    "message": "请先登录。"
+  },
+  "toast_communities_refreshed": {
+    "message": "已刷新 $1 个社区。"
+  },
+  "rules_title": {
+    "message": "规则集"
+  },
+  "rules_import": {
+    "message": "导入"
+  },
+  "rules_export": {
+    "message": "导出"
+  },
+  "rules_name_label": {
+    "message": "名称"
+  },
+  "rules_name_placeholder": {
+    "message": "例如：垃圾过滤"
+  },
+  "rules_scope_label": {
+    "message": "范围"
+  },
+  "rules_scope_global": {
+    "message": "所有实例"
+  },
+  "rules_scope_instance": {
+    "message": "当前实例"
+  },
+  "rules_status_label": {
+    "message": "状态"
+  },
+  "rules_status_enabled": {
+    "message": "启用"
+  },
+  "rules_status_disabled": {
+    "message": "禁用"
+  },
+  "rules_terms_label": {
+    "message": "词条"
+  },
+  "rules_terms_hint": {
+    "message": " |  每行一个词条"
+  },
+  "rules_terms_placeholder": {
+    "message": "spam\n垃圾链接"
+  },
+  "rules_save": {
+    "message": "保存"
+  },
+  "rules_update": {
+    "message": "更新"
+  },
+  "rules_clear": {
+    "message": "清空"
+  },
+  "rules_saved_sets": {
+    "message": "已保存的规则集"
+  },
+  "rules_set_count": {
+    "message": "$1 个规则集"
+  },
+  "rules_empty_title": {
+    "message": "无规则集"
+  },
+  "rules_empty_desc": {
+    "message": "添加一个新的规则集。"
+  },
+  "rules_meta": {
+    "message": "$1 个词条  |  $2"
+  },
+  "rules_selected": {
+    "message": "已选择"
+  },
+  "rules_use": {
+    "message": "使用"
+  },
+  "rules_edit": {
+    "message": "编辑"
+  },
+  "rules_delete": {
+    "message": "删除"
+  },
+  "rules_toast_activated": {
+    "message": "已更新当前规则集。"
+  },
+  "rules_toast_enter_name": {
+    "message": "请输入规则集名称。"
+  },
+  "rules_toast_saved": {
+    "message": "规则集已保存。"
+  },
+  "rules_toast_keep_one": {
+    "message": "至少需要保留一个规则集。"
+  },
+  "rules_confirm_delete": {
+    "message": "删除“$1”？"
+  },
+  "rules_imported_name": {
+    "message": "导入的过滤规则"
+  },
+  "rules_default_set_name": {
+    "message": "规则集 $1"
+  },
+  "rules_err_invalid_file": {
+    "message": "无效的规则文件。"
+  },
+  "rules_toast_imported": {
+    "message": "已导入 $1 个规则集。"
+  },
+  "history_title": {
+    "message": "操作历史"
+  },
+  "history_export": {
+    "message": "导出"
+  },
+  "history_period_label": {
+    "message": "时间段"
+  },
+  "history_period_7": {
+    "message": "最近 7 天"
+  },
+  "history_period_15": {
+    "message": "最近 15 天"
+  },
+  "history_period_30": {
+    "message": "最近 30 天"
+  },
+  "history_period_90": {
+    "message": "最近 90 天"
+  },
+  "history_period_365": {
+    "message": "最近 365 天"
+  },
+  "history_period_all": {
+    "message": "全部"
+  },
+  "history_page_size_label": {
+    "message": "每页数量"
+  },
+  "history_empty_desc": {
+    "message": "所选时间段内无操作记录。"
+  },
+  "settings_instance_login_title": {
+    "message": "实例与登录"
+  },
+  "settings_instance_label": {
+    "message": "实例"
+  },
+  "settings_instance_preset_aria": {
+    "message": "预设实例"
+  },
+  "settings_custom_address": {
+    "message": "自定义地址..."
+  },
+  "settings_custom_instances_group": {
+    "message": "自定义实例"
+  },
+  "settings_builtin_instances_group": {
+    "message": "预授权实例"
+  },
+  "settings_custom_instance_hint": {
+    "message": "可输入任意 Lemmy 实例 URL（https:// 或 http://）。仅在检查或登录时请求访问权限。"
+  },
+  "settings_save_custom_btn": {
+    "message": "保存到列表"
+  },
+  "settings_remove_custom_btn": {
+    "message": "移除"
+  },
+  "toast_custom_instance_saved": {
+    "message": "已保存自定义实例。"
+  },
+  "toast_custom_instance_removed": {
+    "message": "已移除自定义实例。"
+  },
+  "settings_username_label": {
+    "message": "用户名 / 邮箱"
+  },
+  "settings_password_label": {
+    "message": "密码"
+  },
+  "settings_totp_label": {
+    "message": "两步验证码"
+  },
+  "settings_totp_placeholder": {
+    "message": "可选"
+  },
+  "settings_captcha_title": {
+    "message": "Lemmy 验证码"
+  },
+  "settings_captcha_placeholder": {
+    "message": "输入图中答案"
+  },
+  "settings_refresh": {
+    "message": "刷新"
+  },
+  "settings_login_btn": {
+    "message": "登录"
+  },
+  "settings_logging_in": {
+    "message": "连接中…"
+  },
+  "settings_probe_btn": {
+    "message": "检查"
+  },
+  "settings_probing": {
+    "message": "检查中…"
+  },
+  "settings_open_tab": {
+    "message": "在新标签页打开"
+  },
+  "settings_autoload_label": {
+    "message": "打开时自动加载队列"
+  },
+  "err_unknown": {
+    "message": "未知错误"
+  },
+  "err_instance_unreachable": {
+    "message": "无法访问实例。请检查服务器地址和网络连接。"
+  },
+  "err_api_version_missing": {
+    "message": "未检测到 Lemmy API 版本。"
+  },
+  "err_invalid_json": {
+    "message": "无效的 JSON 响应。"
+  },
+  "err_api_not_found": {
+    "message": "未找到 Lemmy API。$1"
+  },
+  "err_permission_denied": {
+    "message": "已拒绝访问 $1 的权限。"
+  },
+  "banner_conn_verified_title": {
+    "message": "连接已验证"
+  },
+  "banner_conn_verified_msg": {
+    "message": "Lemmy $1 API 已响应。"
+  },
+  "banner_conn_ready_msg": {
+    "message": "Lemmy $1 API 可访问。"
+  },
+  "banner_verification_required": {
+    "message": "需要验证"
+  },
+  "banner_probe_failed": {
+    "message": "检查失败"
+  },
+  "err_credentials_required": {
+    "message": "需要用户名和密码。"
+  },
+  "err_captcha_required": {
+    "message": "请输入验证码答案。"
+  },
+  "err_captcha_requested": {
+    "message": "实例需要验证码。"
+  },
+  "err_token_missing": {
+    "message": "无法获取会话令牌。"
+  },
+  "err_captcha_fetch_failed": {
+    "message": "无法加载验证码图片。"
+  },
+  "banner_logged_in_title": {
+    "message": "已登录"
+  },
+  "toast_logged_in": {
+    "message": "已登录。"
+  },
+  "banner_login_failed": {
+    "message": "登录失败"
+  },
+  "banner_logged_out_title": {
+    "message": "已退出"
+  },
+  "banner_logged_out_msg": {
+    "message": "会话令牌已移除。"
+  },
+  "banner_session_expired_title": {
+    "message": "会话已过期"
+  },
+  "banner_session_expired_msg": {
+    "message": "请重新登录。"
+  },
+  "int_title": {
+    "message": "集成"
+  },
+  "int_toggle_title": {
+    "message": "启用 Meshranium 集成"
+  },
+  "int_toggle_aria": {
+    "message": "启用集成"
+  },
+  "int_sw_export_report": {
+    "message": "创建审核报告"
+  },
+  "int_sw_documentize": {
+    "message": "创建文档"
+  },
+  "int_sw_send_details": {
+    "message": "发送详情"
+  },
+  "int_sw_summarize_llm": {
+    "message": "摘要 (LLM)"
+  },
+  "int_ss_import_log": {
+    "message": "导入审核日志"
+  },
+  "int_ss_import_table": {
+    "message": "作为表格导入"
+  },
+  "int_send": {
+    "message": "发送"
+  },
+  "int_send_mobile": {
+    "message": "发送 (移动端)"
+  },
+  "int_setup_title": {
+    "message": "安装设置"
+  },
+  "int_setup_desktop": {
+    "message": "桌面端"
+  },
+  "int_setup_desktop_1": {
+    "message": "在此电脑上安装 Meshranium Connect。"
+  },
+  "int_setup_desktop_2": {
+    "message": "启动并让其在系统托盘中运行。"
+  },
+  "int_setup_desktop_3": {
+    "message": "此扩展会自动连接到它。"
+  },
+  "int_setup_mobile": {
+    "message": "移动端"
+  },
+  "int_setup_mobile_1": {
+    "message": "在手机上安装 Meshranium Mobile。"
+  },
+  "int_setup_mobile_2": {
+    "message": "通过 Meshranium Connect 配对一次。"
+  },
+  "int_err_no_permission": {
+    "message": "未授予 Meshranium 权限。"
+  },
+  "int_err_payload_large": {
+    "message": "数据过大，无法传输。"
+  },
+  "int_err_connect_failed": {
+    "message": "无法连接到 Meshranium。"
+  },
+  "int_status_title": {
+    "message": "Meshranium 状态"
+  },
+  "int_status_mobile_ready": {
+    "message": "移动端传输已就绪。"
+  },
+  "int_status_connected": {
+    "message": "Meshranium Connect 已连接。"
+  },
+  "int_err_enable_first": {
+    "message": "请先开启集成开关。"
+  },
+  "int_err_no_items": {
+    "message": "未找到可导出的版主日志或操作历史。"
+  },
+  "int_mobile_started": {
+    "message": "已开始向 $1 进行移动端传输。"
+  },
+  "int_err_transfer_failed": {
+    "message": "传输失败。"
+  },
+  "int_exported_to": {
+    "message": "已导出至 $1。"
+  },
+  "int_toast_native_denied": {
+    "message": "未授予 Native Messaging 权限。"
+  },
+  "settings_show_media_label": {
+    "message": "在队列中显示媒体预览"
+  },
+  "modal_close": {
+    "message": "关闭"
+  },
+  "media_open_preview": {
+    "message": "打开预览"
+  },
+  "label_comments_count": {
+    "message": "$1 条评论"
+  },
+  "modlog_target_user": {
+    "message": "目标用户"
+  },
+  "modlog_reason": {
+    "message": "原因"
+  },
+  "modlog_state_removed": {
+    "message": "已移除"
+  },
+  "modlog_state_restored": {
+    "message": "已恢复"
+  },
+  "modlog_state_unlocked": {
+    "message": "已解锁"
+  },
+  "modlog_state_banned": {
+    "message": "已封禁"
+  },
+  "modlog_state_unbanned": {
+    "message": "已解封"
+  },
+  "modlog_expires": {
+    "message": "到期时间"
+  },
+  "int_err_app_not_running": {
+    "message": "目标应用未运行。请启动后重试。"
+  },
+  "int_err_host_missing": {
+    "message": "Meshranium Connect 未运行。"
+  },
+  "int_err_timeout": {
+    "message": "连接超时，请重试。"
+  }
+}

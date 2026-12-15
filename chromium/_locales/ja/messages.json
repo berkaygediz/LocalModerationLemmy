@@ -1,0 +1,764 @@
+{
+  "extensionName": {
+    "message": "LocalModeration for Lemmy"
+  },
+  "extensionDescription": {
+    "message": "Lemmyモデレーター向けのローカルモデレーション作業場、永続的なキーワードルールセット、Meshranium連携。"
+  },
+  "popup_lemmy_session": {
+    "message": "Lemmyセッション"
+  },
+  "popup_instance": {
+    "message": "インスタンス"
+  },
+  "popup_account": {
+    "message": "アカウント"
+  },
+  "popup_managed_communities": {
+    "message": "管理コミュニティ"
+  },
+  "popup_open_panel": {
+    "message": "モデレーターパネル"
+  },
+  "status_not_logged_in": {
+    "message": "未ログイン"
+  },
+  "status_verification_pending": {
+    "message": "認証待ち"
+  },
+  "status_session_open": {
+    "message": "ログイン中"
+  },
+  "status_unreadable": {
+    "message": "状態を取得できません"
+  },
+  "mesh_status_checking": {
+    "message": "確認中"
+  },
+  "mesh_status_mobile": {
+    "message": "モバイル (Deep link)"
+  },
+  "mesh_status_off": {
+    "message": "オフ"
+  },
+  "mesh_status_no_permission": {
+    "message": "権限なし"
+  },
+  "mesh_status_connected": {
+    "message": "接続済み"
+  },
+  "mesh_status_host_open": {
+    "message": "ホスト起動中"
+  },
+  "account_login": {
+    "message": "ログイン"
+  },
+  "account_session_closed": {
+    "message": "ログアウト中"
+  },
+  "account_session_active": {
+    "message": "セッション"
+  },
+  "account_settings": {
+    "message": "設定"
+  },
+  "account_logout": {
+    "message": "ログアウト"
+  },
+  "nav_workspace_aria": {
+    "message": "ワークスペース"
+  },
+  "nav_queue": {
+    "message": "キュー"
+  },
+  "nav_rules": {
+    "message": "ルールセット"
+  },
+  "nav_history": {
+    "message": "履歴"
+  },
+  "nav_settings": {
+    "message": "設定"
+  },
+  "queue_tabs_aria": {
+    "message": "キュータブ"
+  },
+  "qtab_all": {
+    "message": "すべて"
+  },
+  "qtab_reports": {
+    "message": "通報"
+  },
+  "qtab_matches": {
+    "message": "ルール一致"
+  },
+  "qtab_content": {
+    "message": "コンテンツ"
+  },
+  "qtab_modlog": {
+    "message": "モッドログ"
+  },
+  "queue_community_aria": {
+    "message": "コミュニティ絞り込み"
+  },
+  "queue_all_communities": {
+    "message": "すべての管理コミュニティ"
+  },
+  "queue_kind_aria": {
+    "message": "コンテンツ種別"
+  },
+  "queue_kind_both": {
+    "message": "すべて"
+  },
+  "queue_kind_posts": {
+    "message": "投稿"
+  },
+  "queue_kind_comments": {
+    "message": "コメント"
+  },
+  "queue_sort_aria": {
+    "message": "並び替え"
+  },
+  "queue_sort_new": {
+    "message": "新着"
+  },
+  "queue_sort_hot": {
+    "message": "人気"
+  },
+  "queue_sort_active": {
+    "message": "アクティブ"
+  },
+  "queue_modlog_action_aria": {
+    "message": "モッドログ操作"
+  },
+  "queue_modlog_all": {
+    "message": "すべての操作"
+  },
+  "queue_modlog_remove_post": {
+    "message": "投稿削除"
+  },
+  "queue_modlog_remove_comment": {
+    "message": "コメント削除"
+  },
+  "queue_modlog_lock_post": {
+    "message": "投稿ロック"
+  },
+  "queue_modlog_ban_community": {
+    "message": "コミュニティBAN"
+  },
+  "queue_page_size_aria": {
+    "message": "ページサイズ"
+  },
+  "queue_refresh_title": {
+    "message": "更新"
+  },
+  "pagination_prev": {
+    "message": "前へ"
+  },
+  "pagination_next": {
+    "message": "次へ"
+  },
+  "pagination_page": {
+    "message": "ページ $1"
+  },
+  "pagination_range_page": {
+    "message": "$1–$2  |  ページ $3"
+  },
+  "pagination_page_of": {
+    "message": "ページ $1 / $2"
+  },
+  "sidebar_communities": {
+    "message": "コミュニティ"
+  },
+  "sidebar_refresh_communities_title": {
+    "message": "コミュニティを更新"
+  },
+  "sidebar_summary": {
+    "message": "概要"
+  },
+  "sidebar_open_reports": {
+    "message": "未処理の通報"
+  },
+  "sidebar_actions_7d": {
+    "message": "過去7日間の操作"
+  },
+  "sidebar_active_ruleset": {
+    "message": "有効なルールセット"
+  },
+  "sidebar_none": {
+    "message": "なし"
+  },
+  "sidebar_login_hint": {
+    "message": "設定からログインしてください。"
+  },
+  "queue_empty_autoload_title": {
+    "message": "自動読み込みオフ"
+  },
+  "queue_empty_autoload_desc": {
+    "message": "ボタンを押してデータを取得してください。"
+  },
+  "queue_load_btn": {
+    "message": "キューを読み込む"
+  },
+  "queue_empty_signed_out_desc": {
+    "message": "設定タブからLemmyアカウントでログインしてください。"
+  },
+  "queue_empty_clean_title": {
+    "message": "キューは空です"
+  },
+  "queue_empty_clean_all_desc": {
+    "message": "未処理の通報やルール一致はありません。"
+  },
+  "queue_empty_clean_reports_desc": {
+    "message": "未処理の通報はありません。"
+  },
+  "queue_empty_no_terms_title": {
+    "message": "有効な語句がありません"
+  },
+  "queue_empty_no_terms_desc": {
+    "message": "ルールセットタブから検索語句を追加してください。"
+  },
+  "queue_empty_no_matches_title": {
+    "message": "一致なし"
+  },
+  "queue_empty_no_matches_desc": {
+    "message": "このページには有効なルールセットに一致するコンテンツがありません。"
+  },
+  "queue_empty_no_content_title": {
+    "message": "コンテンツが見つかりません"
+  },
+  "queue_empty_no_content_desc": {
+    "message": "選択した条件に一致する項目がありません。"
+  },
+  "queue_empty_no_communities_title": {
+    "message": "コミュニティなし"
+  },
+  "queue_empty_no_communities_desc": {
+    "message": "管理中のコミュニティが見つかりません。"
+  },
+  "queue_empty_no_records_title": {
+    "message": "記録なし"
+  },
+  "queue_empty_no_records_desc": {
+    "message": "管理コミュニティ内でこの条件に一致する記録はありません。"
+  },
+  "queue_err_load": {
+    "message": "キューを読み込めませんでした"
+  },
+  "queue_err_reports": {
+    "message": "通報を読み込めませんでした"
+  },
+  "queue_err_scan": {
+    "message": "スキャンに失敗しました"
+  },
+  "queue_err_content": {
+    "message": "コンテンツを読み込めませんでした"
+  },
+  "queue_err_modlog": {
+    "message": "モッドログを読み込めませんでした"
+  },
+  "action_approve": {
+    "message": "承認"
+  },
+  "action_remove": {
+    "message": "削除"
+  },
+  "action_lock": {
+    "message": "ロック"
+  },
+  "action_unlock": {
+    "message": "ロック解除"
+  },
+  "action_copy_link": {
+    "message": "リンクをコピー"
+  },
+  "action_open": {
+    "message": "開く"
+  },
+  "label_reporter": {
+    "message": "通報者 @$1: $2"
+  },
+  "label_match": {
+    "message": "一致: $1"
+  },
+  "label_locked": {
+    "message": "ロック済み"
+  },
+  "label_post": {
+    "message": "投稿"
+  },
+  "label_comment": {
+    "message": "コメント"
+  },
+  "label_user": {
+    "message": "ユーザー"
+  },
+  "label_moderator": {
+    "message": "モデレーター"
+  },
+  "toast_link_copied": {
+    "message": "リンクをコピーしました。"
+  },
+  "toast_link_copy_failed": {
+    "message": "リンクをコピーできませんでした。"
+  },
+  "toast_report_resolved": {
+    "message": "通報を承認しました。"
+  },
+  "history_report_resolved": {
+    "message": "通報を承認"
+  },
+  "history_report_reopened": {
+    "message": "通報を再開"
+  },
+  "toast_missing_content_id": {
+    "message": "コンテンツIDが見つかりません。"
+  },
+  "prompt_reason": {
+    "message": "理由 (任意):"
+  },
+  "confirm_lock_toggle": {
+    "message": "ロック状態を切り替えますか？"
+  },
+  "confirm_remove_content": {
+    "message": "このコンテンツを削除しますか？"
+  },
+  "toast_action_applied": {
+    "message": "操作を適用しました。"
+  },
+  "history_post_unlocked": {
+    "message": "投稿のロックを解除"
+  },
+  "history_post_locked": {
+    "message": "投稿をロック"
+  },
+  "history_post_removed": {
+    "message": "投稿を削除"
+  },
+  "history_comment_removed": {
+    "message": "コメントを削除"
+  },
+  "toast_login_first": {
+    "message": "先にログインしてください。"
+  },
+  "toast_communities_refreshed": {
+    "message": "$1件のコミュニティを更新しました。"
+  },
+  "rules_title": {
+    "message": "ルールセット"
+  },
+  "rules_import": {
+    "message": "インポート"
+  },
+  "rules_export": {
+    "message": "エクスポート"
+  },
+  "rules_name_label": {
+    "message": "セット名"
+  },
+  "rules_name_placeholder": {
+    "message": "例: スパムフィルター"
+  },
+  "rules_scope_label": {
+    "message": "対象範囲"
+  },
+  "rules_scope_global": {
+    "message": "すべてのインスタンス"
+  },
+  "rules_scope_instance": {
+    "message": "現在のインスタンス"
+  },
+  "rules_status_label": {
+    "message": "状態"
+  },
+  "rules_status_enabled": {
+    "message": "有効"
+  },
+  "rules_status_disabled": {
+    "message": "無効"
+  },
+  "rules_terms_label": {
+    "message": "語句"
+  },
+  "rules_terms_hint": {
+    "message": " |  1行に1語句"
+  },
+  "rules_terms_placeholder": {
+    "message": "spam\n迷惑リンク"
+  },
+  "rules_save": {
+    "message": "保存"
+  },
+  "rules_update": {
+    "message": "更新"
+  },
+  "rules_clear": {
+    "message": "クリア"
+  },
+  "rules_saved_sets": {
+    "message": "保存済みセット"
+  },
+  "rules_set_count": {
+    "message": "$1件"
+  },
+  "rules_empty_title": {
+    "message": "ルールセットなし"
+  },
+  "rules_empty_desc": {
+    "message": "新しいルールセットを追加してください。"
+  },
+  "rules_meta": {
+    "message": "$1語句  |  $2"
+  },
+  "rules_selected": {
+    "message": "選択中"
+  },
+  "rules_use": {
+    "message": "使用"
+  },
+  "rules_edit": {
+    "message": "編集"
+  },
+  "rules_delete": {
+    "message": "削除"
+  },
+  "rules_toast_activated": {
+    "message": "有効なルールセットを更新しました。"
+  },
+  "rules_toast_enter_name": {
+    "message": "セット名を入力してください。"
+  },
+  "rules_toast_saved": {
+    "message": "ルールセットを保存しました。"
+  },
+  "rules_toast_keep_one": {
+    "message": "少なくとも1つのルールセットが必要です。"
+  },
+  "rules_confirm_delete": {
+    "message": "「$1」を削除しますか？"
+  },
+  "rules_imported_name": {
+    "message": "インポートしたフィルター"
+  },
+  "rules_default_set_name": {
+    "message": "セット $1"
+  },
+  "rules_err_invalid_file": {
+    "message": "無効なルールファイルです。"
+  },
+  "rules_toast_imported": {
+    "message": "$1件のセットをインポートしました。"
+  },
+  "history_title": {
+    "message": "操作履歴"
+  },
+  "history_export": {
+    "message": "エクスポート"
+  },
+  "history_period_label": {
+    "message": "期間"
+  },
+  "history_period_7": {
+    "message": "過去7日間"
+  },
+  "history_period_15": {
+    "message": "過去15日間"
+  },
+  "history_period_30": {
+    "message": "過去30日間"
+  },
+  "history_period_90": {
+    "message": "過去90日間"
+  },
+  "history_period_365": {
+    "message": "過去365日間"
+  },
+  "history_period_all": {
+    "message": "すべて"
+  },
+  "history_page_size_label": {
+    "message": "ページサイズ"
+  },
+  "history_empty_desc": {
+    "message": "選択した期間に操作履歴はありません。"
+  },
+  "settings_instance_login_title": {
+    "message": "インスタンスとログイン"
+  },
+  "settings_instance_label": {
+    "message": "インスタンス"
+  },
+  "settings_instance_preset_aria": {
+    "message": "プリセットインスタンス"
+  },
+  "settings_custom_address": {
+    "message": "カスタムアドレス..."
+  },
+  "settings_custom_instances_group": {
+    "message": "カスタムインスタンス"
+  },
+  "settings_builtin_instances_group": {
+    "message": "事前承認済みインスタンス"
+  },
+  "settings_custom_instance_hint": {
+    "message": "任意のLemmyインスタンスURL（https:// または http://）を入力できます。権限は確認またはログイン時にのみ要求されます。"
+  },
+  "settings_save_custom_btn": {
+    "message": "リストに保存"
+  },
+  "settings_remove_custom_btn": {
+    "message": "削除"
+  },
+  "toast_custom_instance_saved": {
+    "message": "カスタムインスタンスを保存しました。"
+  },
+  "toast_custom_instance_removed": {
+    "message": "カスタムインスタンスを削除しました。"
+  },
+  "settings_username_label": {
+    "message": "ユーザー名 / メール"
+  },
+  "settings_password_label": {
+    "message": "パスワード"
+  },
+  "settings_totp_label": {
+    "message": "2段階認証コード"
+  },
+  "settings_totp_placeholder": {
+    "message": "任意"
+  },
+  "settings_captcha_title": {
+    "message": "Lemmy CAPTCHA"
+  },
+  "settings_captcha_placeholder": {
+    "message": "画像の文字"
+  },
+  "settings_refresh": {
+    "message": "更新"
+  },
+  "settings_login_btn": {
+    "message": "ログイン"
+  },
+  "settings_logging_in": {
+    "message": "接続中…"
+  },
+  "settings_probe_btn": {
+    "message": "確認"
+  },
+  "settings_probing": {
+    "message": "確認中…"
+  },
+  "settings_open_tab": {
+    "message": "タブで開く"
+  },
+  "settings_autoload_label": {
+    "message": "起動時にキューを自動読み込み"
+  },
+  "err_unknown": {
+    "message": "不明なエラー"
+  },
+  "err_instance_unreachable": {
+    "message": "インスタンスに接続できません。URLと接続を確認してください。"
+  },
+  "err_api_version_missing": {
+    "message": "Lemmy APIバージョンが検出されません。"
+  },
+  "err_invalid_json": {
+    "message": "無効なJSON応答です。"
+  },
+  "err_api_not_found": {
+    "message": "Lemmy APIが見つかりません。$1"
+  },
+  "err_permission_denied": {
+    "message": "$1へのアクセス権限が拒否されました。"
+  },
+  "banner_conn_verified_title": {
+    "message": "接続確認済み"
+  },
+  "banner_conn_verified_msg": {
+    "message": "Lemmy $1 APIが応答しました。"
+  },
+  "banner_conn_ready_msg": {
+    "message": "Lemmy $1 APIに接続できます。"
+  },
+  "banner_verification_required": {
+    "message": "認証が必要です"
+  },
+  "banner_probe_failed": {
+    "message": "確認に失敗しました"
+  },
+  "err_credentials_required": {
+    "message": "ユーザー名とパスワードが必要です。"
+  },
+  "err_captcha_required": {
+    "message": "CAPTCHAの回答を入力してください。"
+  },
+  "err_captcha_requested": {
+    "message": "インスタンスがCAPTCHAを要求しています。"
+  },
+  "err_token_missing": {
+    "message": "セッショントークンを取得できませんでした。"
+  },
+  "err_captcha_fetch_failed": {
+    "message": "CAPTCHA画像を読み込めませんでした。"
+  },
+  "banner_logged_in_title": {
+    "message": "ログイン中"
+  },
+  "toast_logged_in": {
+    "message": "ログインしました。"
+  },
+  "banner_login_failed": {
+    "message": "ログインに失敗しました"
+  },
+  "banner_logged_out_title": {
+    "message": "ログアウトしました"
+  },
+  "banner_logged_out_msg": {
+    "message": "セッショントークンを削除しました。"
+  },
+  "banner_session_expired_title": {
+    "message": "セッション期限切れ"
+  },
+  "banner_session_expired_msg": {
+    "message": "再度ログインしてください。"
+  },
+  "int_title": {
+    "message": "連携"
+  },
+  "int_toggle_title": {
+    "message": "Meshranium連携を有効にする"
+  },
+  "int_toggle_aria": {
+    "message": "連携を有効にする"
+  },
+  "int_sw_export_report": {
+    "message": "モデレーションレポート作成"
+  },
+  "int_sw_documentize": {
+    "message": "ドキュメント作成"
+  },
+  "int_sw_send_details": {
+    "message": "詳細を送信"
+  },
+  "int_sw_summarize_llm": {
+    "message": "要約 (LLM)"
+  },
+  "int_ss_import_log": {
+    "message": "モデレーションログをインポート"
+  },
+  "int_ss_import_table": {
+    "message": "表としてインポート"
+  },
+  "int_send": {
+    "message": "送信"
+  },
+  "int_send_mobile": {
+    "message": "送信 (モバイル)"
+  },
+  "int_setup_title": {
+    "message": "セットアップ"
+  },
+  "int_setup_desktop": {
+    "message": "デスクトップ"
+  },
+  "int_setup_desktop_1": {
+    "message": "このPCにMeshranium Connectをインストールします。"
+  },
+  "int_setup_desktop_2": {
+    "message": "起動してシステムトレイで常駐させます。"
+  },
+  "int_setup_desktop_3": {
+    "message": "この拡張機能は自動的に接続します。"
+  },
+  "int_setup_mobile": {
+    "message": "モバイル"
+  },
+  "int_setup_mobile_1": {
+    "message": "スマートフォンにMeshranium Mobileをインストールします。"
+  },
+  "int_setup_mobile_2": {
+    "message": "Meshranium Connect経由で一度ペアリングします。"
+  },
+  "int_err_no_permission": {
+    "message": "Meshraniumの権限がありません。"
+  },
+  "int_err_payload_large": {
+    "message": "転送するにはデータが大きすぎます。"
+  },
+  "int_err_connect_failed": {
+    "message": "Meshraniumに接続できませんでした。"
+  },
+  "int_status_title": {
+    "message": "Meshranium状態"
+  },
+  "int_status_mobile_ready": {
+    "message": "モバイル転送の準備完了。"
+  },
+  "int_status_connected": {
+    "message": "Meshranium Connect接続済み。"
+  },
+  "int_err_enable_first": {
+    "message": "先に連携トグルを有効にしてください。"
+  },
+  "int_err_no_items": {
+    "message": "エクスポートするモッドログまたは操作履歴がありません。"
+  },
+  "int_mobile_started": {
+    "message": "$1へのモバイル転送を開始しました。"
+  },
+  "int_err_transfer_failed": {
+    "message": "転送に失敗しました。"
+  },
+  "int_exported_to": {
+    "message": "$1にエクスポートしました。"
+  },
+  "int_toast_native_denied": {
+    "message": "Native Messagingの権限が拒否されました。"
+  },
+  "settings_show_media_label": {
+    "message": "キューにメディアプレビューを表示"
+  },
+  "modal_close": {
+    "message": "閉じる"
+  },
+  "media_open_preview": {
+    "message": "プレビューを開く"
+  },
+  "label_comments_count": {
+    "message": "$1件のコメント"
+  },
+  "modlog_target_user": {
+    "message": "対象ユーザー"
+  },
+  "modlog_reason": {
+    "message": "理由"
+  },
+  "modlog_state_removed": {
+    "message": "削除済み"
+  },
+  "modlog_state_restored": {
+    "message": "復元済み"
+  },
+  "modlog_state_unlocked": {
+    "message": "ロック解除"
+  },
+  "modlog_state_banned": {
+    "message": "BAN済み"
+  },
+  "modlog_state_unbanned": {
+    "message": "BAN解除"
+  },
+  "modlog_expires": {
+    "message": "期限"
+  },
+  "int_err_app_not_running": {
+    "message": "対象アプリが起動していません。起動してから再試行してください。"
+  },
+  "int_err_host_missing": {
+    "message": "Meshranium Connect が実行されていません。"
+  },
+  "int_err_timeout": {
+    "message": "接続がタイムアウトしました。再試行してください。"
+  }
+}
