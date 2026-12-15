@@ -1,10 +1,9 @@
 {
   "manifest_version": 3,
   "name": "__MSG_extensionName__",
-  "version": "1.0.0.0",
+  "version": "1.0.0.1",
   "description": "__MSG_extensionDescription__",
   "default_locale": "en",
-  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvWOObIYek9D39Y7mSFtb1x9LTC5tQMcSmcKpexFmN5ea45X2cfXCeLYODg1XpZTO9Mg6xKN1EoJowgHxAZqb43qRpsAKAjPUqjkZ9rAO7k4EIo/tN6Av9WZ8SLoqdb31TuEI6Ze/wLAQKTui4qrB3QeEZM/wxSwt1MtkY+oX3ONQLJ1DucS+ma0bRgm0R0wtJljHGUbKhgGFUgBYivUOIg5T7coIvL20O059dYk2nvfCCuB8Rk/S4NWKraRgysiOIuTFZr1F6oEwjBs5hoof6jFrwZxAFjH+xjgshlsocAdEMlkqrQU1D9OK4BezXs7WOionOU72MEXwP6CZIQd3QQIDAQAB",
   "icons": {
     "16": "images/icon16.png",
     "48": "images/icon48.png",
